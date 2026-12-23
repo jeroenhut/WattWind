@@ -32,6 +32,15 @@ nu|now
 laatst bewaard|last saved
 Grafiek van snelheid tegen vermogen|Chart of speed against power
 Vergelijken|Compare
+Uitkomst|Result
+Alle|All
+Beeld|Display
+Instellingen|Settings
+Herstel|Reset
+Soort fiets|Type of bike
+Paneel groter of kleiner|Make panel larger or smaller
+Paneel sluiten|Close panel
+Sleep om te draaien, knijp om te zoomen|Drag to rotate, pinch to zoom
 Bewaar deze opstelling|Save this setup
 Hoe rekent deze windtunnel?|How does this wind tunnel work?
 Fiets|Bike
@@ -327,7 +336,7 @@ const PATROON = [
   [`(.*?)ten opzichte van de bewaarde (.+)`, '$1compared with the saved $2'],
   [`Bij ${N} km/u scheelt dat ${N} W (in je voordeel|in je nadeel)`, (m, v, x, k) => `At ${punt(v)} km/h that is ${x} W ${k === 'in je voordeel' ? 'in your favour' : 'against you'}`],
   [`Bij een aanstroomhoek van ${N}°`, 'At a yaw angle of $1°'], [`Waar je ${N} watt blijft`, 'Where your $1 watts go'], [`${N} km/u`, '$1 km/h'], ['Nu: (.+)', 'Now: $1'],
-  ['Verwijder maat (.+)', 'Remove size $1'], ['Verwijder (.+)', 'Remove $1'], ['(.+) (langzamer|sneller) over 40 km', (m, a, b) => `${a} ${b === 'sneller' ? 'faster' : 'slower'} over 40 km`],
+  ['(.+) (hoger|lager)', (m, a, b) => `${w(a)} ${b === 'hoger' ? 'up' : 'down'}`], ['Verwijder maat (.+)', 'Remove size $1'], ['Verwijder (.+)', 'Remove $1'], ['(.+) (langzamer|sneller) over 40 km', (m, a, b) => `${a} ${b === 'sneller' ? 'faster' : 'slower'} over 40 km`],
   ['(\\d+) van (\\d+) fietsen', '$1 of $2 bikes'], ['(\\d+) fietsen', '$1 bikes'], [`Stack ${N} mm, reach ${N} mm, stuurpen ${N} mm`, 'Stack $1 mm, reach $2 mm, stem $3 mm'],
   [`(.+) hoog, ${N} mm breed, ${N} g`, (m, a, b, g) => `${a.replace('dicht', 'disc')} deep, ${b} mm wide, ${g} g`], [`Crr ${N} op de rol`, 'Crr $1 on the drum'],
   ['Zet op gemiddeld \\((.+)\\)', 'Set to average ($1)'], [`${N} omw/min`, '$1 rpm'], [`${N}° dieper`, '$1° deeper'], [`${N}° rechter`, '$1° straighter'], [`${N}° naar buiten`, '$1° outward'], [`${N}° naar binnen`, '$1° inward'], [`${N}° omlaag`, '$1° down'], [`${N}° omhoog`, '$1° up'],

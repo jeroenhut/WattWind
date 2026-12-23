@@ -59,8 +59,8 @@ export class Stage {
     this.r.setPixelRatio(this.dpr || Math.min(devicePixelRatio, 1.75)); this.r.setSize(w, h, false); this.kader();
   }
   kader() { // midden van het beeld naar het vrije vlak tussen de panelen schuiven
-    const { l, r, o, b } = this.marge, w = this.bw, h = this.bh, vw = Math.max(200, w - l - r), vh = Math.max(200, h - o - b), a = vw / vh; this.cam.aspect = w / h; const basis = 25, nodig = this.nodig || 1.36; let f = a < nodig ? 2 * Math.atan(Math.tan(basis * Math.PI / 360) * nodig / a) * 180 / Math.PI : basis; f = 2 * Math.atan(Math.tan(f * Math.PI / 360) * h / vh) * 180 / Math.PI; this.cam.fov = f;
-    this.cam.setViewOffset(w, h, (r - l) / 2, (o - b) / 2, w, h); this.cam.updateProjectionMatrix(); this.pxPerM = 2 * Math.tan(f * Math.PI / 360) / h;
+    const { l, r, o, b } = this.marge, w = this.bw, h = this.bh, vw = Math.max(200, w - l - r), vh = Math.max(200, h - o - b), a = vw / vh; this.cam.aspect = w / h; const basis = this.basis || 25, nodig = this.nodig || 1.36; let f = a < nodig ? 2 * Math.atan(Math.tan(basis * Math.PI / 360) * nodig / a) * 180 / Math.PI : basis; f = 2 * Math.atan(Math.tan(f * Math.PI / 360) * h / vh) * 180 / Math.PI; this.cam.fov = f;
+    this.cam.setViewOffset(w, h, (r - l) / 2, (b - o) / 2, w, h); this.cam.updateProjectionMatrix(); this.pxPerM = 2 * Math.tan(f * Math.PI / 360) / h;
   }
 
   teken(dt) {

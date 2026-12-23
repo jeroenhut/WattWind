@@ -1,0 +1,97 @@
+/* Telefoon en smalle tablet: beeld schermvullend, vermogensbalk en tabbladen onderin, instellingen in een sleepbaar paneel */
+html,body{overflow:hidden;overscroll-behavior:none;height:100%}
+#app{height:100vh;height:100dvh;grid-template:minmax(0,1fr) auto auto/minmax(0,1fr);grid-template-areas:"beeld" "balk" "tabs";-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+#links{display:none}
+#toneel{grid-area:beeld;container-type:normal}
+#blad{grid-area:beeld;align-self:end;z-index:4;display:flex;flex-direction:column;overflow:hidden;background:var(--vlak);border-radius:16px 16px 0 0;box-shadow:0 -10px 34px #0007;transition:height .3s cubic-bezier(.2,.8,.25,1);will-change:height}
+#blad.sleept{transition:none}
+#vermogen{grid-area:balk;z-index:6}
+#tabs{grid-area:tabs;z-index:6}
+
+/* kop van het beeld */
+#kop{left:0;right:0;top:0;max-width:none;padding:calc(10px + env(safe-area-inset-top)) 16px 26px;background:linear-gradient(#14161899,#14161800)}
+#kop .titel{justify-content:space-between}#kop h1{font-size:19px}#kop p{font-size:13.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:92px}
+#taal button{min-height:36px;min-width:42px;padding:0 10px}
+
+/* zwevende knoppen en hun venster */
+#zweef{position:absolute;right:12px;top:calc(62px + env(safe-area-inset-top));display:grid;gap:8px;z-index:3}
+#zweef button{width:54px;height:54px;border:0;border-radius:12px;background:color-mix(in srgb,var(--vlak) 90%,transparent);color:var(--ink);display:grid;place-items:center;align-content:center;gap:1px;padding:0}
+#zweef svg{width:23px;height:23px}#zweef span{font:500 11.5px/1.1 var(--smal);color:var(--zacht)}#zweef button[aria-expanded=true]{background:var(--ink);color:#141618}#zweef button[aria-expanded=true] span{color:#141618}
+#beeld{display:none}#beeld[data-open]{display:grid;gap:12px;justify-content:stretch;align-items:start;grid-template-columns:minmax(0,1fr);position:absolute;left:auto;right:74px;top:calc(62px + env(safe-area-inset-top));bottom:auto;width:min(292px,calc(100% - 88px));padding:10px;background:var(--vlak);border-radius:14px;box-shadow:0 8px 30px #0008;z-index:5}
+#modus{display:none!important}#beeld[data-open=camera] :is(#lagen,#laagregel,#legenda),#beeld[data-open=lagen] #standen{display:none}
+#beeld .rij{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;background:none;padding:0}#beeld #lagen{grid-template-columns:repeat(3,1fr)}#toneel:not([data-modus=fiets]) #lagen{grid-template-columns:1fr 1fr}
+#beeld .rij button{min-height:46px;padding:0 6px;font-size:15px;background:var(--vlak2);border-radius:9px;color:var(--ink)}#beeld .rij button[aria-pressed=true]{background:var(--ink);color:#141618}
+#laagregel{order:0;display:grid;gap:4px}#laagregel label{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:0 2px;background:none;font-size:14px}#laagregel input[type=range]{width:100%;grid-column:1/-1;order:3}#laagregel .link{padding:8px 0;font-size:14px}
+#legenda{position:static;text-align:left}#legenda i,#legenda span{width:100%;margin-left:0}#legenda:empty{display:none}
+#hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);white-space:nowrap;padding:9px 16px;border-radius:20px;background:color-mix(in srgb,var(--vlak) 88%,transparent);color:var(--ink);font-size:14px;pointer-events:none;transition:opacity .35s}#hint.weg{opacity:0}#hint[hidden]{display:none}
+#rijlabels b{font-size:13px}#rijlabels span{display:none}
+
+/* paneel */
+.bladkop{position:relative;flex:none;display:flex;align-items:center;gap:6px;padding:12px 8px 4px 18px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.greep{position:absolute;left:50%;top:6px;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:#5a6265}
+.bladkop h2{font-size:19px;flex:1}
+.rond{width:44px;height:44px;border:0;background:none;border-radius:50%;color:var(--zacht);display:grid;place-items:center;padding:0;flex:none}.rond svg{width:24px;height:24px;transition:transform .25s}.rond:active{background:var(--vlak2);color:var(--ink)}#blad[data-stand=vol] .rond[aria-expanded] svg{transform:rotate(180deg)}
+.bladlijf{flex:1;min-height:0;position:relative}
+.bladlijf>*{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#blad[data-toon=rechts] #paneel,#blad:not([data-toon=rechts]) #rechts{display:none}
+#blad[data-toon=rechts] .herstelplek{display:none}
+#herstel{padding:0;box-shadow:none;background:none;gap:8px}#herstel span{display:none}#herstel button{flex:none;border:0;background:var(--vlak2);border-radius:20px;min-height:40px;padding:0 14px;font-size:14px}
+#paneel{padding:8px 16px calc(24px + env(safe-area-inset-bottom))}#paneel>*+*{margin-top:22px}
+#paneel,#rechts{scrollbar-width:none}#paneel::-webkit-scrollbar,#rechts::-webkit-scrollbar{display:none}
+
+/* bediening voor duimen */
+input[type=range]{height:44px;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:6px}input[type=range]::-webkit-slider-thumb{width:28px;height:28px;margin-top:-11px}input[type=range]::-moz-range-thumb{width:28px;height:28px}
+.schuifrij{display:grid;grid-template-columns:44px 1fr 44px;gap:10px;align-items:center}.stapje{display:grid;place-items:center;height:44px;border:0;border-radius:10px;background:var(--vlak2);font:500 23px/1 var(--smal);touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.stapje:active{background:#3a4144}
+#paneel .kopje{margin-bottom:4px;font-size:16px}.kopje output{font-size:18px}
+.seg button{min-height:46px}select{min-height:48px}.link.klein{min-height:44px}
+.zoekveld input{font-size:16px;min-height:46px}.zoekveld button{width:42px;height:42px;top:2px;right:2px}
+.knop,#bewaar{min-height:50px;font-size:16px}.knop:disabled{color:#6d7577}
+.houdingen{grid-template-columns:repeat(3,1fr)}.houdingen .kaart{padding:4px 4px 10px}.houdingen svg{height:66px}.houdingen b{font-size:14.5px}
+.kaart:active{background:#30363a}
+
+/* fietskeuze */
+#blad[data-stand=vol] .zoekkop{position:sticky;top:-8px;z-index:2}#paneel.gefilterd>.gekozen{display:none}
+#paneel>.zoekkop{background:var(--vlak);margin:-8px -16px 0;padding:8px 16px 10px}#blad[data-stand=vol] .zoekkop{box-shadow:0 8px 10px -8px #0009}
+.zoekrij{display:grid;grid-template-columns:1fr 128px;gap:8px}.zoekrij .zoekveld{margin:0}.zoekrij select{min-height:46px;padding:0 8px;font-size:16px}
+.chips{display:flex;gap:7px;overflow-x:auto;margin:10px -16px 0;padding:0 16px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:0;border-radius:20px;min-height:40px;padding:0 15px;background:var(--vlak2);color:var(--ink);font:500 15px/1 var(--smal)}.chips button[aria-pressed=true]{background:var(--ink);color:#141618}
+.gekozen{display:grid;grid-template-columns:124px 1fr;gap:4px 14px;align-items:center}.gekozen img{width:124px;border-radius:10px;aspect-ratio:16/9;object-fit:cover;background:#2a2e31}.gekozen>div:nth-child(2){display:grid}.gekozen b{font:600 18px/1.2 var(--smal)}.gekozen small{color:var(--zacht);font-size:13.5px}.gekozen>div:last-child{grid-column:1/-1;margin-top:8px}
+#paneel>.gekozen{margin-top:12px}.keus.fietsen{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}#paneel>.gekozen+.noot{margin-bottom:-10px}
+
+/* vermogensbalk: twee vakken waarvan er een de schuif heeft, en de CdA */
+#vermogen{position:relative;display:grid;grid-template-columns:1fr 1.25fr auto;gap:0 6px;padding:8px 10px 48px;border:0;box-shadow:0 -1px 0 var(--bg)}
+.veld{position:static;display:grid;grid-template-columns:auto 1fr;gap:0 8px;align-items:baseline;padding:5px 8px 7px;border-radius:10px;cursor:pointer}.veld label{font-size:13.5px}.veld.actief{background:var(--vlak2)}.veld.actief label{color:var(--ink)}
+.veld .getal{grid-column:1/-1;justify-self:start;gap:5px}.getal input{font-size:29px;text-align:left;width:3ch}.getal span{font-size:15px}.veld:not(.actief) .getal input{pointer-events:none}
+.veld input[type=range]{display:none}.veld.actief input[type=range]{display:block;position:absolute;left:18px;right:18px;bottom:2px;width:auto}
+.verschil{display:block;grid-area:1/2;justify-self:end;font:600 14px/1 var(--smal);color:var(--warm);font-variant-numeric:tabular-nums}.verschil.beter{color:#7fd6a4}
+#cdaknop{border:0;background:none;text-align:left;padding:5px 8px 7px;border-radius:10px;display:grid;align-content:start}#cdaknop:active{background:var(--vlak2)}#cdaknop small{font:500 13.5px/1.45 var(--smal);color:var(--zacht)}#cdaknop b{font:600 29px/1 var(--smal);font-variant-numeric:tabular-nums}#cdaknop em{font:500 15px var(--smal);color:var(--zacht);margin-left:5px}
+
+/* tabbladen */
+#tabs{grid-template-columns:repeat(6,1fr);gap:0;padding:0 4px env(safe-area-inset-bottom);background:var(--vlak);box-shadow:0 -1px 0 var(--bg)}
+#tabs button{display:grid;place-items:center;align-content:center;gap:3px;min-height:56px;border:0;font-size:12.5px;padding:0}#tabs svg{width:25px;height:25px}#tabs button[aria-selected=true]{color:var(--accent);border:0}
+
+/* uitkomst */
+#rechts{background:none;display:flex;flex-direction:column}#rechts section{padding:10px 16px 20px}#rechts #vergelijk{order:1}#rechts #verdeling{order:2}#rechts #curve{order:3}#rechts #uitleg{order:4}
+#rechts section+section{padding-top:18px}#cda h2{display:none}.groot{margin-top:0}#hoe{min-height:44px}.ops .weg{width:44px;height:44px}.ops button.naam{min-height:44px}
+
+/* vensters als paneel van onderen */
+dialog{width:100%;max-width:none;margin:auto 0 0;max-height:92dvh;border-radius:16px 16px 0 0}.dkop{padding:14px 12px 8px 18px}.dkop button{width:44px;height:44px}.dlijf{padding:4px 18px calc(24px + env(safe-area-inset-bottom));overscroll-behavior:contain}.vak{font-size:16px}
+
+@media(max-width:350px){.zoekrij{grid-template-columns:1fr 104px}.getal input,#cdaknop b{font-size:25px}#cdaknop em{display:none}#tabs button{font-size:11.5px}#beeld #lagen button{font-size:13.5px}}
+@media(min-width:600px){.houdingen{grid-template-columns:repeat(6,1fr)}#rechts{display:grid;grid-template-columns:1fr 1fr;align-content:start}#blad:not([data-toon=rechts]) #rechts{display:none}}
+/* liggende telefoon: paneel rechts naast het beeld */
+@media(max-height:520px) and (orientation:landscape){
+  #app{grid-template:minmax(0,1fr) auto/minmax(0,1fr) minmax(320px,46%);grid-template-areas:"beeld beeld" "balk tabs"}
+  #blad{grid-column:2;border-radius:16px 0 0 0;transition:none}.greep,.rond[aria-expanded]{display:none}.bladkop{padding-top:4px;cursor:default}
+  #vermogen{grid-template-columns:repeat(3,auto);justify-content:start;align-items:center;padding:4px 158px 4px 8px}.veld,#cdaknop{padding:3px 8px 5px}.getal input,#cdaknop b{font-size:23px}
+  .veld.actief input[type=range]{grid-area:auto;left:auto;right:14px;width:134px;bottom:calc(50% - 22px)}#kop .titel{justify-content:flex-start}
+  #cdaknop em{display:none}.verschil{grid-area:1/1;justify-self:start;margin:0;line-height:1.45}.veld:has(.verschil:not(:empty)) label{visibility:hidden}
+  #tabs button{min-height:50px}#kop p{display:none}#zweef{top:52px;right:auto;left:12px}#beeld[data-open]{right:auto;left:74px;top:8px;width:292px;max-height:calc(100% - 16px);overflow:auto}#rechts{display:flex}.houdingen{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:720px) and (max-height:520px) and (orientation:landscape){#cdaknop{display:none}}
+@media(prefers-reduced-motion:reduce){#blad{transition:none}}
+
+#kop p{transition:opacity .2s}#app:has(#blad:not([data-stand=dicht])) #kop p{opacity:0}
+#cdaknop small{line-height:19.6px}#cdaknop span{display:flex;align-items:baseline;line-height:1}
+.chips{position:relative}#paneel>.zoekkop+.gekozen+.noot{margin-top:14px}

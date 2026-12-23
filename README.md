@@ -23,6 +23,7 @@ Statische webapp (HTML, CSS, JavaScript-modules, Three.js r180). Geen bouwstap n
 | `js/bike.js`, `js/fit.js` | fiets opbouwen, wielen, geometrie en maatkeuze |
 | `js/stage.js` | studio, camera, meting van het frontale oppervlak |
 | `js/opslag.js`, `js/vensters.js` | bewaren, dialogen |
+| `js/mobiel.js`, `css/mobiel.css` | indeling tot 980 px breed: paneel, tabbladen onderin, vermogensbalk |
 | `data/ijking.json` | vormfactor per houding |
 
 ## Lichaam
