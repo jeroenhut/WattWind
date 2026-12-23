@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WattWind</title>
+<meta name="claude:search" content="Interactieve 3D-windtunnel voor racefietsen. Je kiest fiets, wielset, renner en houding, stelt vermogen en wind in, en ziet live de luchtstroming, de CdA en de bijbehorende snelheid. Donkere studio met rooklijnen rond een fietser, panelen links en rechts. Ook wel: aerodynamica-simulator, CdA-calculator, bike aero configurator.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@400;500;600;700&family=Saira:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<div id="app">
+  <main id="toneel">
+    <canvas id="doek" aria-label="3D-weergave van de renner in de windtunnel"></canvas>
+    <div id="laden" role="status"><p>Windtunnel wordt opgebouwd</p><div class="balk"><i id="laadbalk"></i></div><small id="laadtekst">Modellen laden</small></div>
+    <header id="kop"><div class="titel"><h1>WattWind</h1><div id="taal" class="rij" role="group" aria-label="Taal / Language" data-geen-taal><button type="button" data-taal="nl" lang="nl" title="Nederlands">NL</button><button type="button" data-taal="en" lang="en" title="English">EN</button></div></div><p id="samenvatting"></p></header>
+    <div id="beeld" aria-label="Weergave">
+      <div class="rij" id="modus" role="group" aria-label="Weergave van de renner"></div>
+      <div class="rij" id="standen" role="group" aria-label="Camera"></div>
+      <div class="rij" id="lagen" role="group" aria-label="Lagen"></div>
+      <div id="laagregel"></div>
+    </div>
+    <div id="aanwijzer" hidden></div><div id="legenda"></div>
+    <div id="rijlabels"></div>
+  </main>
+
+  <aside id="links" aria-label="Opstelling">
+    <nav id="tabs" role="tablist" aria-label="Onderdelen van de opstelling"></nav>
+    <div id="paneel"></div>
+    <div id="herstel"></div>
+  </aside>
+
+  <section id="vermogen" aria-label="Vermogen en snelheid">
+    <div class="veld"><label for="watt">Vermogen</label><div class="getal"><input id="watt" type="text" inputmode="numeric" autocomplete="off"><span>W</span></div><input id="wattschuif" type="range" min="0" max="600" step="5" aria-label="Vermogen"></div>
+    <div class="veld"><label for="snel">Snelheid</label><div class="getal"><input id="snel" type="text" inputmode="decimal" autocomplete="off"><span>km/u</span></div><input id="snelschuif" type="range" min="5" max="65" step="0.1" aria-label="Snelheid"></div>
+  </section>
+
+  <aside id="rechts" aria-label="Resultaat">
+    <section id="cda"><h2>CdA van deze opstelling</h2><p class="groot"><b id="cdawaarde">0,000</b><span>m²</span></p><p id="cdadelta" class="delta"></p>
+      <div id="voorvlak"><canvas id="silhouet" width="300" height="500" role="img" aria-label="Vooraanzicht van renner en fiets"></canvas><dl id="vlakmaten"></dl></div></section>
+    <section id="verdeling"><h2 id="verdeelkop">Waar je vermogen blijft</h2><div id="stapel"></div></section>
+    <section id="curve"><h2>Snelheid per vermogen</h2><p id="grafieksleutel" hidden><i></i>nu <i class="r"></i>laatst bewaard</p><svg id="grafiek" role="img" aria-label="Grafiek van snelheid tegen vermogen"></svg></section>
+    <section id="vergelijk"><h2>Vergelijken</h2><div id="opstellingen"></div><button id="bewaar" type="button">Bewaar deze opstelling</button></section>
+    <section id="uitleg"><button id="hoe" type="button" class="link">Hoe rekent deze windtunnel?</button></section>
+  </aside>
+</div>
+<dialog id="venster"></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

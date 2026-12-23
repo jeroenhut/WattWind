@@ -1,0 +1,44 @@
+{
+ "toelichting": "cd = vormfactor van de renner per houding, zo gekozen dat een man van 1,78 m en 75 kg op de Attain (maat 56, R.35, racehelm, koersshirt) op de CdA in de tabel uitkomt. schaal = exponent waarmee de vormfactor met het lichaamsgewicht daalt. De houding op het ligstuur volgt uit de hoogte van de armsteunen op de gekozen fiets.",
+ "schaal": -0.2,
+ "cd": {
+  "tops": 0.6303,
+  "hoods": 0.5237,
+  "drops": 0.4937,
+  "aerohoods": 0.4568,
+  "dropslaag": 0.4789,
+  "opzet": 0.4975
+ },
+ "tabel": [
+  [
+   "Bovenop",
+   0.368,
+   "tops"
+  ],
+  [
+   "Remgrepen",
+   0.33,
+   "hoods"
+  ],
+  [
+   "Beugels",
+   0.307,
+   "drops"
+  ],
+  [
+   "Aero-grepen",
+   0.272,
+   "aerohoods"
+  ],
+  [
+   "Diep in de beugels",
+   0.282,
+   "dropslaag"
+  ],
+  [
+   "Ligstuur",
+   0.264,
+   "opzet"
+  ]
+ ]
+}

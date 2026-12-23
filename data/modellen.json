@@ -1,0 +1,419 @@
+{
+ "attain": {
+  "naam": "Endurance (Attain-vorm)",
+  "bestand": "assets/attain.glb.txt",
+  "basis": "cube-attain-c62-slx-2025",
+  "basismaat": "56",
+  "stuurpen": 100,
+  "frontaal": {
+   "onderbuis": 0.026,
+   "zitbuis": 0.017,
+   "vork": 0.013,
+   "balhoofd": 0.025
+  },
+  "grepen": {
+   "hood_right": [
+    556,
+    -201,
+    690
+   ],
+   "hood_tip_right": [
+    600,
+    -201,
+    731
+   ],
+   "drop_right": [
+    532,
+    -206,
+    604
+   ],
+   "top_right": [
+    462,
+    -120,
+    683
+   ],
+   "stem_center": [
+    461,
+    0,
+    669
+   ]
+  },
+  "zadelklem": [
+   -211.59,
+   0,
+   714.32
+  ]
+ },
+ "agree": {
+  "naam": "Aero (Agree-vorm)",
+  "bestand": "assets/agree.glb.txt",
+  "basis": "cube-agree-c62-pro-2027",
+  "basismaat": "56",
+  "stuurpen": 110,
+  "frontaal": {
+   "onderbuis": 0.022,
+   "zitbuis": 0.015,
+   "vork": 0.011,
+   "balhoofd": 0.021
+  },
+  "grepen": {
+   "hood_right": [
+    590,
+    -201,
+    634
+   ],
+   "hood_tip_right": [
+    632,
+    -201,
+    667
+   ],
+   "drop_right": [
+    561,
+    -207,
+    558
+   ],
+   "top_right": [
+    472,
+    -120,
+    634
+   ],
+   "stem_center": [
+    473,
+    0,
+    620
+   ]
+  },
+  "zadelklem": [
+   -220.69,
+   0,
+   716.84
+  ]
+ },
+ "aerorace": {
+  "naam": "Aero (diep profiel)",
+  "bestand": "assets/aerorace.glb.txt",
+  "geometrie": {
+   "stack": 565,
+   "reach": 392,
+   "balhoofd": 130,
+   "hoekBalhoofd": 73.5,
+   "hoekZitbuis": 73,
+   "zitbuis": 530,
+   "helling": 4,
+   "liggend": 405,
+   "bbDrop": 70,
+   "wielbasis": 982,
+   "stuurpen": 110,
+   "crank": 172.5,
+   "lengte": [
+    175,
+    185
+   ]
+  },
+  "stuurpen": 110,
+  "frontaal": {
+   "onderbuis": 0.021,
+   "zitbuis": 0.014,
+   "vork": 0.01,
+   "balhoofd": 0.019
+  },
+  "grepen": {
+   "hood_right": [
+    591,
+    -201,
+    627
+   ],
+   "hood_tip_right": [
+    633,
+    -201,
+    660
+   ],
+   "drop_right": [
+    562,
+    -207,
+    551
+   ],
+   "top_right": [
+    473,
+    -120,
+    627
+   ],
+   "stem_center": [
+    474,
+    0,
+    613
+   ]
+  },
+  "zadelklem": [
+   -226.93,
+   0,
+   714.89
+  ]
+ },
+ "klim": {
+  "naam": "Licht raceframe",
+  "bestand": "assets/klim.glb.txt",
+  "geometrie": {
+   "stack": 565,
+   "reach": 395,
+   "balhoofd": 157,
+   "hoekBalhoofd": 73.5,
+   "hoekZitbuis": 73.5,
+   "zitbuis": 494,
+   "helling": 9.7,
+   "liggend": 410,
+   "bbDrop": 72,
+   "wielbasis": 991,
+   "stuurpen": 110,
+   "crank": 172.5,
+   "lengte": [
+    175,
+    185
+   ]
+  },
+  "stuurpen": 110,
+  "frontaal": {
+   "onderbuis": 0.022,
+   "zitbuis": 0.015,
+   "vork": 0.011,
+   "balhoofd": 0.022
+  },
+  "grepen": {
+   "hood_right": [
+    594,
+    -201,
+    627
+   ],
+   "hood_tip_right": [
+    636,
+    -201,
+    660
+   ],
+   "drop_right": [
+    565,
+    -207,
+    551
+   ],
+   "top_right": [
+    476,
+    -120,
+    627
+   ],
+   "stem_center": [
+    477,
+    0,
+    613
+   ]
+  },
+  "zadelklem": [
+   -220.68,
+   0,
+   716.84
+  ]
+ },
+ "gravel": {
+  "naam": "Gravel",
+  "bestand": "assets/gravel.glb.txt",
+  "geometrie": {
+   "stack": 595,
+   "reach": 390,
+   "balhoofd": 160,
+   "hoekBalhoofd": 71.5,
+   "hoekZitbuis": 73.5,
+   "zitbuis": 500,
+   "helling": 13,
+   "liggend": 425,
+   "bbDrop": 76,
+   "wielbasis": 1040,
+   "stuurpen": 90,
+   "crank": 172.5,
+   "lengte": [
+    175,
+    185
+   ]
+  },
+  "stuurpen": 90,
+  "frontaal": {
+   "onderbuis": 0.027,
+   "zitbuis": 0.017,
+   "vork": 0.014,
+   "balhoofd": 0.026
+  },
+  "grepen": {
+   "hood_right": [
+    551,
+    -201,
+    694
+   ],
+   "hood_tip_right": [
+    595,
+    -201,
+    735
+   ],
+   "drop_right": [
+    496,
+    -217.6,
+    591
+   ],
+   "top_right": [
+    457,
+    -120,
+    687
+   ],
+   "stem_center": [
+    456,
+    0,
+    673
+   ]
+  },
+  "zadelklem": [
+   -226.43,
+   0,
+   715.14
+  ]
+ },
+ "staal": {
+  "naam": "Klassiek staal",
+  "bestand": "assets/staal.glb.txt",
+  "geometrie": {
+   "stack": 565,
+   "reach": 385,
+   "balhoofd": 150,
+   "hoekBalhoofd": 73,
+   "hoekZitbuis": 73.5,
+   "zitbuis": 550,
+   "helling": 0,
+   "liggend": 410,
+   "bbDrop": 70,
+   "wielbasis": 988,
+   "stuurpen": 110,
+   "crank": 172.5,
+   "lengte": [
+    175,
+    185
+   ]
+  },
+  "stuurpen": 110,
+  "frontaal": {
+   "onderbuis": 0.016,
+   "zitbuis": 0.015,
+   "vork": 0.012,
+   "balhoofd": 0.018
+  },
+  "grepen": {
+   "hood_right": [
+    566,
+    -201,
+    664
+   ],
+   "hood_tip_right": [
+    610,
+    -201,
+    705
+   ],
+   "drop_right": [
+    542,
+    -206,
+    581
+   ],
+   "top_right": [
+    472,
+    -120,
+    657
+   ],
+   "stem_center": [
+    471,
+    0,
+    643
+   ]
+  },
+  "zadelklem": [
+   -226.43,
+   0,
+   715.14
+  ],
+  "kleuren": {
+   "cockpit": "#c9cdd0",
+   "tape": "#7a4a2a",
+   "zadelpen": "#c9cdd0",
+   "zadel": "#5e3a22"
+  }
+ },
+ "tijdrit": {
+  "naam": "Tijdrit",
+  "bestand": "assets/tijdrit.glb.txt",
+  "geometrie": {
+   "stack": 520,
+   "reach": 420,
+   "balhoofd": 95,
+   "hoekBalhoofd": 72.5,
+   "hoekZitbuis": 78,
+   "zitbuis": 500,
+   "helling": 0,
+   "liggend": 405,
+   "bbDrop": 72,
+   "wielbasis": 1000,
+   "stuurpen": 65,
+   "crank": 172.5,
+   "lengte": [
+    175,
+    185
+   ]
+  },
+  "stuurpen": 65,
+  "frontaal": {
+   "onderbuis": 0.022,
+   "zitbuis": 0.014,
+   "vork": 0.011,
+   "balhoofd": 0.018
+  },
+  "grepen": {
+   "ext_right": [
+    718,
+    -51,
+    642
+   ],
+   "pad_right": [
+    474,
+    -74,
+    626
+   ],
+   "base_right": [
+    590,
+    -206,
+    540
+   ],
+   "stem_center": [
+    488,
+    0,
+    545
+   ],
+   "hood_right": [
+    590,
+    -206,
+    554
+   ],
+   "hood_tip_right": [
+    632,
+    -206,
+    568
+   ],
+   "drop_right": [
+    560,
+    -206,
+    550
+   ],
+   "top_right": [
+    492,
+    -120,
+    545
+   ]
+  },
+  "zadelklem": [
+   -159.85,
+   0,
+   732.78
+  ],
+  "ligstuur": true
+ }
+}

@@ -1,0 +1,36 @@
+import asyncio
+from playwright.async_api import async_playwright
+async def main():
+    async with async_playwright() as p:
+        b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
+        pg=await b.new_page(viewport={'width':1300,'height':950}); fout=[]
+        pg.on('console',lambda m:fout.append(m.text[:300]) if m.type=='error' and 'ERR_FAILED' not in m.text and 'ERR_TUNNEL' not in m.text else None);pg.on('pageerror',lambda e:fout.append('ERR '+str(e)[:500]))
+        await pg.route('**/fonts.g*/**',lambda r:r.abort())
+        await pg.goto('http://127.0.0.1:8123/app/index.html?raster=test')
+        await pg.wait_for_function('window.__w && document.getElementById("laden").classList.contains("klaar")',timeout=100000)
+        S=lambda:pg.evaluate('JSON.stringify({S:__w.S,m:__w.B.modus,kop:document.getElementById("samenvatting").textContent,cda:document.getElementById("cdawaarde").textContent})')
+        W=pg.wait_for_timeout; K=lambda s:pg.click(s,force=True)
+        await W(3000)
+        await K('#modus >> text=Staand');await W(2500);print('staand',await S(), await pg.get_attribute('#tab-renner','aria-selected'))
+        await pg.evaluate("(()=>{const i=document.getElementById('vet');i.value=30;i.dispatchEvent(new Event('input'))})()");await W(1500);print('vet 30',await S(),(await pg.inner_text('#lijfmaten')).replace('\n',' '),await pg.inner_text('#vetnoot'),await pg.inner_text('#vetauto'))
+        await K('#paneel >> text=Vrouw');await W(2500);print('vrouw',await S(),await pg.inner_text('#vetnoot'))
+        await K('#modus >> text=Vet vergelijken');await W(4000);print('rij',await pg.inner_text('#rijlabels'));await pg.screenshot(path='klik1.png',timeout=120000)
+        await K('#herstel >> text=Renner herstellen');await W(2500);print('herstel',await S(),await pg.inner_text('#herstel'))
+        await K('#herstel >> text=Ongedaan maken');await W(2500);print('undo',await S(),await pg.inner_text('#herstel'))
+        await K('#tab-fiets');await W(300);await K('text=Speedmax CF');await W(3500);print('tt',await S())
+        await K('text=Nuroad');await W(3500);print('gravel',await S())
+        await K('#tab-houding');await W(1500);await K('.houdingen >> text=Diep');await W(2000);print('diep',await S());await pg.screenshot(path='klik2.png',timeout=120000)
+        await K('#herstel >> text=Alles herstellen');await W(5000);print('alles',await S(),await pg.inner_text('#herstel'))
+        await K('#tab-renner');await W(500);await pg.screenshot(path='klik3.png',timeout=120000)
+        await K('#paneel >> text=Spieren');await W(2500);bx=await pg.evaluate("(()=>{const r=document.getElementById('doek').getBoundingClientRect();return [r.left,r.top,r.width,r.height]})()")
+        nm=set()
+        for fx,fy in ((.5,.45),(.48,.35),(.45,.5),(.53,.55),(.47,.42),(.55,.62)):
+            await pg.mouse.move(bx[0]+bx[2]*fx,bx[1]+bx[3]*fy);await W(500);nm.add(await pg.evaluate("document.getElementById('aanwijzer').hidden?'-':document.getElementById('aanwijzer').textContent"))
+        print('spieren',nm,await pg.inner_text('#legenda'));await pg.screenshot(path='klik4.png',timeout=120000)
+        await K('#paneel >> text=Vetlaag');await W(2000);await pg.mouse.move(bx[0]+bx[2]*.48,bx[1]+bx[3]*.45);await W(600);print('vetlaag',await pg.inner_text('#aanwijzer'),await pg.inner_text('#legenda'));await K('#paneel >> text=Huid');await W(1500)
+        await K('#tab-fiets');await W(500);await pg.fill('#zoekfiets','cube 2027');await W(400);print('zoek',[x.replace(chr(10),' ') for x in await pg.locator('.fietslijst .kaart').all_inner_texts()],await pg.inner_text('#paneel .noot >> nth=0'))
+        await pg.fill('#zoekfiets','gravel');await W(300);print('gravel',await pg.locator('.fietslijst .kaart').count());await pg.fill('#zoekfiets','xyz');await W(300);print(await pg.inner_text('.merkkeuze'));await pg.fill('#zoekfiets','');await pg.select_option('#merk','Trek');await W(300);print('trek',await pg.locator('.fietslijst .kaart').count());await pg.screenshot(path='klik5.png',timeout=120000)
+        await pg.select_option('#merk','');await pg.fill('#zoekfiets','pro fe');await W(300);await K('.fietslijst .kaart');await W(5000);print('fe',await S())
+        await K('#tab-houding');await W(800);await pg.evaluate("(()=>{for(const [k,v] of [['spacers',30],['stuur',-40],['schouder',12]]){const i=document.getElementById(k);i.value=v;i.dispatchEvent(new Event('input'))}})()");await W(4000);print('afstel',await S(),(await pg.inner_text('#positie')).replace(chr(10),' '));await pg.screenshot(path='klik6.png',timeout=120000)
+        await K('#hoe');await W(800);print((await pg.inner_text('#venster'))[:300]);print('FOUTEN',fout);await b.close()
+asyncio.run(main())

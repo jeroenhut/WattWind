@@ -1,0 +1,101 @@
+{
+ "banden": [
+  {
+   "id": "conti-gp5000-s-tr-30",
+   "naam": "Continental Grand Prix 5000 S TR 30",
+   "crr": 0.003,
+   "bron": "Bicycle Rolling Resistance, 10,0 W per band"
+  },
+  {
+   "id": "conti-grand-prix-30",
+   "naam": "Continental Grand Prix 30",
+   "crr": 0.0041,
+   "bron": "Bicycle Rolling Resistance, waarde van de Grand Prix TR 28 (13,7 W)"
+  },
+  {
+   "id": "conti-gp5000-tt-tr-30",
+   "naam": "Continental Grand Prix 5000 TT TR 30",
+   "crr": 0.00255,
+   "bron": "Bicycle Rolling Resistance, 8,5 W per band"
+  },
+  {
+   "id": "trainingsband",
+   "naam": "Stevige trainingsband",
+   "crr": 0.0055,
+   "bron": "Schatting"
+  },
+  {
+   "id": "gravel-45",
+   "naam": "Gravelband 45 mm, fijn profiel",
+   "crr": 0.0062,
+   "bron": "Schatting voor glad asfalt"
+  },
+  {
+   "id": "g-one-overland-45",
+   "naam": "Schwalbe G-One Overland 45",
+   "crr": 0.006,
+   "bron": "Schatting voor glad asfalt"
+  }
+ ],
+ "helmen": [
+  {
+   "id": "race",
+   "naam": "Racehelm, geventileerd",
+   "dcda": 0
+  },
+  {
+   "id": "aero",
+   "naam": "Aerohelm",
+   "dcda": -0.0085,
+   "bron": "Vormeffect zo gekozen dat het verschil met een geventileerde helm op 0,008 m² uitkomt: windtunneltests vonden 8 watt bij 40 km/h (Cyclingnews) en 11 watt bij 45 km/h (BikeRadar)."
+  },
+  {
+   "id": "tt",
+   "naam": "Tijdrithelm met vizier",
+   "dcda": -0.0135,
+   "bron": "Ongeveer 0,012 m² minder dan een geventileerde helm. Metingen tussen een tijdrithelm en een aerohelm lopen uiteen van 4 tot ruim 10 watt bij 45 km/h (Kask, Swiss Side) en hangen sterk af van de hoofdstand."
+  }
+ ],
+ "kleding": [
+  {
+   "id": "los",
+   "naam": "Los shirt of windjack",
+   "dcda": 0.012,
+   "mouw": 0.8
+  },
+  {
+   "id": "race",
+   "naam": "Aansluitend koersshirt",
+   "dcda": 0,
+   "mouw": 0.72
+  },
+  {
+   "id": "pak",
+   "naam": "Aeropak, lange mouwen",
+   "dcda": -0.008,
+   "mouw": 1.86
+  }
+ ],
+ "wegdek": [
+  {
+   "id": "baan",
+   "naam": "Wielerbaan",
+   "factor": 0.85
+  },
+  {
+   "id": "glad",
+   "naam": "Glad asfalt",
+   "factor": 1.0
+  },
+  {
+   "id": "normaal",
+   "naam": "Normaal asfalt",
+   "factor": 1.2
+  },
+  {
+   "id": "ruw",
+   "naam": "Ruw asfalt of klinkers",
+   "factor": 1.7
+  }
+ ]
+}

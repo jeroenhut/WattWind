@@ -1,0 +1,7870 @@
+[
+ {
+  "id": "cube-attain-c62-slx-2025",
+  "merk": "CUBE",
+  "naam": "Attain C:62 SLX",
+  "jaar": 2025,
+  "type": "Endurance",
+  "model": "attain",
+  "kleur": "#86d3d2",
+  "lak": "satijn",
+  "gewicht": 8.0,
+  "groep": "Shimano 105 Di2 (50/34, 11-34)",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-grand-prix-30",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 420,
+  "cda": {
+   "frameset": 0.048,
+   "perGraad": 0.0002
+  },
+  "bron": "Gewicht en onderdelen: productpagina 12GO Biking. Geometrie: cube.eu / Bike Insights. Luchtweerstand: schatting, CUBE publiceert hiervoor geen meetwaarde.",
+  "maten": {
+   "47": {
+    "stack": 525,
+    "reach": 365,
+    "balhoofd": 120,
+    "hoekBalhoofd": 70.6,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 410,
+    "helling": 15.3,
+    "liggend": 420,
+    "bbDrop": 74,
+    "wielbasis": 991,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     145,
+     155
+    ]
+   },
+   "50": {
+    "stack": 538,
+    "reach": 369,
+    "balhoofd": 130,
+    "hoekBalhoofd": 71.1,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 440,
+    "helling": 13.2,
+    "liggend": 420,
+    "bbDrop": 74,
+    "wielbasis": 994,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     155,
+     165
+    ]
+   },
+   "53": {
+    "stack": 561,
+    "reach": 376,
+    "balhoofd": 152,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 470,
+    "helling": 12.2,
+    "liggend": 420,
+    "bbDrop": 74,
+    "wielbasis": 1000,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     165,
+     175
+    ]
+   },
+   "56": {
+    "stack": 591,
+    "reach": 385,
+    "balhoofd": 182,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 12.0,
+    "liggend": 420,
+    "bbDrop": 74,
+    "wielbasis": 1014,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     170,
+     180
+    ]
+   },
+   "58": {
+    "stack": 610,
+    "reach": 388,
+    "balhoofd": 202,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 520,
+    "helling": 11.8,
+    "liggend": 420,
+    "bbDrop": 74,
+    "wielbasis": 1023,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     180,
+     190
+    ]
+   },
+   "60": {
+    "stack": 629,
+    "reach": 392,
+    "balhoofd": 222,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 540,
+    "helling": 11.6,
+    "liggend": 420,
+    "bbDrop": 74,
+    "wielbasis": 1033,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     185,
+     195
+    ]
+   },
+   "62": {
+    "stack": 648,
+    "reach": 391,
+    "balhoofd": 242,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 560,
+    "helling": 11.5,
+    "liggend": 420,
+    "bbDrop": 74,
+    "wielbasis": 1038,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     200
+    ]
+   }
+  },
+  "soort": "Endurance"
+ },
+ {
+  "id": "cube-agree-c62-pro-2027",
+  "merk": "CUBE",
+  "naam": "Agree C:62 Pro",
+  "jaar": 2027,
+  "type": "Allround / aero",
+  "model": "agree",
+  "kleur": "#3fb2f2",
+  "lak": "prisma",
+  "gewicht": 7.6,
+  "groep": "Shimano Ultegra Di2 (50/34, 11-34)",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 420,
+  "cda": {
+   "frameset": 0.0372,
+   "perGraad": -0.00025
+  },
+  "bron": "Gewicht en onderdelen: productpagina 12GO Biking. Geometrie: cube.eu / Bike Insights. Luchtweerstand: schatting, afgeleid van de 10,4 watt winst die CUBE claimt ten opzichte van de vorige Agree.",
+  "maten": {
+   "47": {
+    "stack": 513,
+    "reach": 376,
+    "balhoofd": 112,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 410,
+    "helling": 13.7,
+    "liggend": 412,
+    "bbDrop": 73,
+    "wielbasis": 986,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     145,
+     155
+    ]
+   },
+   "50": {
+    "stack": 523,
+    "reach": 378,
+    "balhoofd": 120,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 440,
+    "helling": 11.3,
+    "liggend": 412,
+    "bbDrop": 73,
+    "wielbasis": 987,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     155,
+     165
+    ]
+   },
+   "53": {
+    "stack": 544,
+    "reach": 383,
+    "balhoofd": 140,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 470,
+    "helling": 10.2,
+    "liggend": 412,
+    "bbDrop": 73,
+    "wielbasis": 994,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     165,
+     175
+    ]
+   },
+   "56": {
+    "stack": 572,
+    "reach": 391,
+    "balhoofd": 170,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 9.9,
+    "liggend": 412,
+    "bbDrop": 71,
+    "wielbasis": 1007,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     170,
+     180
+    ]
+   },
+   "58": {
+    "stack": 591,
+    "reach": 394,
+    "balhoofd": 190,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 520,
+    "helling": 9.7,
+    "liggend": 412,
+    "bbDrop": 71,
+    "wielbasis": 1017,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     180,
+     190
+    ]
+   },
+   "60": {
+    "stack": 606,
+    "reach": 399,
+    "balhoofd": 208,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 540,
+    "helling": 9.2,
+    "liggend": 412,
+    "bbDrop": 69,
+    "wielbasis": 1026,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     185,
+     195
+    ]
+   },
+   "62": {
+    "stack": 628,
+    "reach": 402,
+    "balhoofd": 231,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 560,
+    "helling": 9.4,
+    "liggend": 412,
+    "bbDrop": 69,
+    "wielbasis": 1037,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     190,
+     200
+    ]
+   }
+  },
+  "soort": "Allround"
+ },
+ {
+  "id": "canyon-aeroad-cfr-2025",
+  "merk": "Canyon",
+  "naam": "Aeroad CFR",
+  "jaar": 2025,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#c9ced1",
+  "lak": "satijn",
+  "gewicht": 7.1,
+  "groep": "Shimano Dura-Ace Di2 of SRAM Red AXS",
+  "wielen": "dt-arc-1100-50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0325,
+   "perGraad": -0.0004
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 204 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "2XS": {
+    "stack": 498,
+    "reach": 372,
+    "balhoofd": 88,
+    "hoekBalhoofd": 70,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 441,
+    "helling": 8.6,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 975,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     155,
+     166
+    ]
+   },
+   "XS": {
+    "stack": 520,
+    "reach": 378,
+    "balhoofd": 107,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 471,
+    "helling": 7.6,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 979,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     166,
+     172
+    ]
+   },
+   "S": {
+    "stack": 539,
+    "reach": 390,
+    "balhoofd": 121,
+    "hoekBalhoofd": 72.8,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 501,
+    "helling": 6.3,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 982,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     172,
+     178
+    ]
+   },
+   "M": {
+    "stack": 560,
+    "reach": 393,
+    "balhoofd": 142,
+    "hoekBalhoofd": 73.25,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 531,
+    "helling": 5.3,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 987,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     178,
+     184
+    ]
+   },
+   "L": {
+    "stack": 580,
+    "reach": 401,
+    "balhoofd": 162,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 561,
+    "helling": 4.3,
+    "liggend": 413,
+    "bbDrop": 70,
+    "wielbasis": 1003,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     184,
+     190
+    ]
+   },
+   "XL": {
+    "stack": 606,
+    "reach": 419,
+    "balhoofd": 188,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 591,
+    "helling": 3.8,
+    "liggend": 415,
+    "bbDrop": 70,
+    "wielbasis": 1029,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     190,
+     196
+    ]
+   },
+   "2XL": {
+    "stack": 624,
+    "reach": 429,
+    "balhoofd": 206,
+    "hoekBalhoofd": 73.8,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 621,
+    "helling": 2.7,
+    "liggend": 415,
+    "bbDrop": 70,
+    "wielbasis": 1042,
+    "stuurpen": 130,
+    "crank": 175,
+    "lengte": [
+     196,
+     205
+    ]
+   }
+  }
+ },
+ {
+  "id": "cervelo-s5-2026",
+  "merk": "Cervélo",
+  "naam": "S5",
+  "jaar": 2026,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#e0b83a",
+  "lak": "glans",
+  "gewicht": 7.5,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "reserve-57-64",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0325,
+   "perGraad": -0.00045
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 204 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "48": {
+    "stack": 496,
+    "reach": 367,
+    "balhoofd": 69,
+    "hoekBalhoofd": 71,
+    "hoekZitbuis": 73,
+    "zitbuis": 432,
+    "helling": 9.5,
+    "liggend": 405,
+    "bbDrop": 72.5,
+    "wielbasis": 973,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     155,
+     164
+    ]
+   },
+   "51": {
+    "stack": 519,
+    "reach": 376,
+    "balhoofd": 87,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 73,
+    "zitbuis": 459,
+    "helling": 8.9,
+    "liggend": 405,
+    "bbDrop": 72.5,
+    "wielbasis": 974,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     163,
+     171
+    ]
+   },
+   "54": {
+    "stack": 542,
+    "reach": 384,
+    "balhoofd": 109,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73,
+    "zitbuis": 484,
+    "helling": 8,
+    "liggend": 405,
+    "bbDrop": 70,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     169,
+     178
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 392,
+    "balhoofd": 130,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73,
+    "zitbuis": 508,
+    "helling": 7,
+    "liggend": 405,
+    "bbDrop": 70,
+    "wielbasis": 982,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     184
+    ]
+   },
+   "58": {
+    "stack": 588,
+    "reach": 401,
+    "balhoofd": 157,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73,
+    "zitbuis": 532,
+    "helling": 6,
+    "liggend": 405,
+    "bbDrop": 67.5,
+    "wielbasis": 999,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     191
+    ]
+   },
+   "61": {
+    "stack": 608,
+    "reach": 409,
+    "balhoofd": 173,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73,
+    "zitbuis": 555,
+    "helling": 5,
+    "liggend": 405,
+    "bbDrop": 67.5,
+    "wielbasis": 1013,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "scott-foil-rc-2024",
+  "merk": "Scott",
+  "naam": "Foil RC",
+  "jaar": 2024,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#7a2f3f",
+  "lak": "prisma",
+  "gewicht": 7.0,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "dt-arc-1100-62",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0317,
+   "perGraad": -0.00042
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 203 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 505,
+    "reach": 380,
+    "balhoofd": 103,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 452,
+    "helling": 7.9,
+    "liggend": 412,
+    "bbDrop": 70,
+    "wielbasis": 988,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     155,
+     162
+    ]
+   },
+   "49": {
+    "stack": 511,
+    "reach": 388,
+    "balhoofd": 108,
+    "hoekBalhoofd": 71,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 482,
+    "helling": 5.2,
+    "liggend": 412,
+    "bbDrop": 70,
+    "wielbasis": 993,
+    "stuurpen": 100,
+    "crank": 165,
+    "lengte": [
+     160,
+     168
+    ]
+   },
+   "52": {
+    "stack": 527,
+    "reach": 389,
+    "balhoofd": 121,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 74,
+    "zitbuis": 502,
+    "helling": 4.8,
+    "liggend": 412,
+    "bbDrop": 70,
+    "wielbasis": 991,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     166,
+     174
+    ]
+   },
+   "54": {
+    "stack": 548,
+    "reach": 389,
+    "balhoofd": 141,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.6,
+    "zitbuis": 523,
+    "helling": 5,
+    "liggend": 412,
+    "bbDrop": 70,
+    "wielbasis": 993,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     172,
+     180
+    ]
+   },
+   "56": {
+    "stack": 568,
+    "reach": 394,
+    "balhoofd": 161,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.3,
+    "zitbuis": 542,
+    "helling": 5,
+    "liggend": 412,
+    "bbDrop": 70,
+    "wielbasis": 1000,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     178,
+     186
+    ]
+   },
+   "58": {
+    "stack": 589,
+    "reach": 400,
+    "balhoofd": 181,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73,
+    "zitbuis": 560,
+    "helling": 5.4,
+    "liggend": 412,
+    "bbDrop": 70,
+    "wielbasis": 1009,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     184,
+     192
+    ]
+   },
+   "61": {
+    "stack": 606,
+    "reach": 409,
+    "balhoofd": 199,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 572,
+    "helling": 5,
+    "liggend": 412,
+    "bbDrop": 70,
+    "wielbasis": 1023,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "cube-litening-aero-c68x-2026",
+  "merk": "CUBE",
+  "naam": "Litening Aero C:68X",
+  "jaar": 2026,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#2fa37c",
+  "lak": "prisma",
+  "gewicht": 7.3,
+  "groep": "Shimano Dura-Ace Di2 of SRAM Red AXS",
+  "wielen": "newmen-streem-sprint",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.034,
+   "perGraad": -0.0004
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "50": {
+    "stack": 514,
+    "reach": 389,
+    "balhoofd": 95,
+    "hoekBalhoofd": 72.3,
+    "hoekZitbuis": 75,
+    "zitbuis": 460,
+    "helling": 7.8,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 981,
+    "stuurpen": 100,
+    "crank": 165,
+    "lengte": [
+     158,
+     166
+    ]
+   },
+   "52": {
+    "stack": 524,
+    "reach": 389,
+    "balhoofd": 105,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.2,
+    "zitbuis": 480,
+    "helling": 6.8,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 981,
+    "stuurpen": 100,
+    "crank": 165,
+    "lengte": [
+     164,
+     172
+    ]
+   },
+   "54": {
+    "stack": 542,
+    "reach": 389,
+    "balhoofd": 125,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 6.7,
+    "liggend": 410,
+    "bbDrop": 69,
+    "wielbasis": 984,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     170,
+     178
+    ]
+   },
+   "56": {
+    "stack": 563,
+    "reach": 398,
+    "balhoofd": 145,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 520,
+    "helling": 6.7,
+    "liggend": 410,
+    "bbDrop": 69,
+    "wielbasis": 995,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     184
+    ]
+   },
+   "58": {
+    "stack": 580,
+    "reach": 403,
+    "balhoofd": 165,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73,
+    "zitbuis": 540,
+    "helling": 6.5,
+    "liggend": 410,
+    "bbDrop": 67,
+    "wielbasis": 1005,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     182,
+     190
+    ]
+   },
+   "60": {
+    "stack": 594,
+    "reach": 405,
+    "balhoofd": 180,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 560,
+    "helling": 6,
+    "liggend": 410,
+    "bbDrop": 67,
+    "wielbasis": 1011,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     188,
+     196
+    ]
+   },
+   "62": {
+    "stack": 609,
+    "reach": 412,
+    "balhoofd": 195,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 580,
+    "helling": 5.4,
+    "liggend": 410,
+    "bbDrop": 67,
+    "wielbasis": 1023,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     193,
+     202
+    ]
+   }
+  }
+ },
+ {
+  "id": "giant-propel-advanced-2026",
+  "merk": "Giant",
+  "naam": "Propel Advanced",
+  "jaar": 2026,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#3a63c8",
+  "lak": "glans",
+  "gewicht": 7.4,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0345,
+   "perGraad": -0.00038
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 517,
+    "reach": 376,
+    "balhoofd": 120,
+    "hoekBalhoofd": 71,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 465,
+    "helling": 7.8,
+    "liggend": 405,
+    "bbDrop": 72,
+    "wielbasis": 976,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     155,
+     167
+    ]
+   },
+   "S": {
+    "stack": 528,
+    "reach": 383,
+    "balhoofd": 130,
+    "hoekBalhoofd": 72.3,
+    "hoekZitbuis": 74,
+    "zitbuis": 500,
+    "helling": 5.2,
+    "liggend": 405,
+    "bbDrop": 70,
+    "wielbasis": 977,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     165,
+     175
+    ]
+   },
+   "M": {
+    "stack": 545,
+    "reach": 388,
+    "balhoofd": 145,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 520,
+    "helling": 5,
+    "liggend": 405,
+    "bbDrop": 70,
+    "wielbasis": 980,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     170,
+     180
+    ]
+   },
+   "M/L": {
+    "stack": 562,
+    "reach": 393,
+    "balhoofd": 165,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73,
+    "zitbuis": 545,
+    "helling": 4.2,
+    "liggend": 405,
+    "bbDrop": 67,
+    "wielbasis": 991,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     186
+    ]
+   },
+   "L": {
+    "stack": 581,
+    "reach": 402,
+    "balhoofd": 185,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73,
+    "zitbuis": 575,
+    "helling": 3.1,
+    "liggend": 405,
+    "bbDrop": 67,
+    "wielbasis": 1006,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     192
+    ]
+   },
+   "XL": {
+    "stack": 596,
+    "reach": 412,
+    "balhoofd": 200,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 595,
+    "helling": 2.8,
+    "liggend": 405,
+    "bbDrop": 67,
+    "wielbasis": 1020,
+    "stuurpen": 120,
+    "crank": 172.5,
+    "lengte": [
+     190,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "trek-madone-slr-gen8-2025",
+  "merk": "Trek",
+  "naam": "Madone SLR Gen 8",
+  "jaar": 2025,
+  "type": "Allround / aero",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#d9542b",
+  "lak": "glans",
+  "gewicht": 7.0,
+  "groep": "SRAM Red AXS of Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0358,
+   "perGraad": -0.0003
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 507,
+    "reach": 370,
+    "balhoofd": 100,
+    "hoekBalhoofd": 71.6,
+    "hoekZitbuis": 73.8,
+    "zitbuis": 404,
+    "helling": 13.9,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 971,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     150,
+     158
+    ]
+   },
+   "S": {
+    "stack": 530,
+    "reach": 378,
+    "balhoofd": 121,
+    "hoekBalhoofd": 72.2,
+    "hoekZitbuis": 73.8,
+    "zitbuis": 440,
+    "helling": 11.8,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 976,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     157,
+     165
+    ]
+   },
+   "M": {
+    "stack": 546,
+    "reach": 384,
+    "balhoofd": 136,
+    "hoekBalhoofd": 72.9,
+    "hoekZitbuis": 73.6,
+    "zitbuis": 476,
+    "helling": 9.8,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 981,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     163,
+     173
+    ]
+   },
+   "ML": {
+    "stack": 562,
+    "reach": 389,
+    "balhoofd": 150,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 512,
+    "helling": 7.6,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 980,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     180
+    ]
+   },
+   "L": {
+    "stack": 582,
+    "reach": 394,
+    "balhoofd": 172,
+    "hoekBalhoofd": 73.8,
+    "hoekZitbuis": 73.4,
+    "zitbuis": 548,
+    "helling": 5.5,
+    "liggend": 411,
+    "bbDrop": 68,
+    "wielbasis": 990,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     179,
+     189
+    ]
+   },
+   "XL": {
+    "stack": 610,
+    "reach": 402,
+    "balhoofd": 201,
+    "hoekBalhoofd": 73.9,
+    "hoekZitbuis": 73.4,
+    "zitbuis": 609,
+    "helling": 2.6,
+    "liggend": 412,
+    "bbDrop": 68,
+    "wielbasis": 1007,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     188,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "pinarello-dogma-f-2026",
+  "merk": "Pinarello",
+  "naam": "Dogma F",
+  "jaar": 2026,
+  "type": "Allround / aero",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#5b3fa0",
+  "lak": "prisma",
+  "gewicht": 6.9,
+  "groep": "Shimano Dura-Ace Di2 of Campagnolo Super Record",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0355,
+   "perGraad": -0.00028
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 208 watt bij 45 km/h in de windtunnel van TOUR (model 2025). De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "46,5": {
+    "stack": 517,
+    "reach": 365,
+    "balhoofd": 109,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.4,
+    "zitbuis": 450,
+    "helling": 7.5,
+    "liggend": 407,
+    "bbDrop": 72,
+    "wielbasis": 974,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     158,
+     164
+    ]
+   },
+   "50": {
+    "stack": 525,
+    "reach": 372,
+    "balhoofd": 114,
+    "hoekBalhoofd": 71.4,
+    "hoekZitbuis": 74,
+    "zitbuis": 465,
+    "helling": 6.7,
+    "liggend": 407,
+    "bbDrop": 72,
+    "wielbasis": 975,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     162,
+     168
+    ]
+   },
+   "51,5": {
+    "stack": 532,
+    "reach": 378,
+    "balhoofd": 119,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 73.7,
+    "zitbuis": 485,
+    "helling": 5.2,
+    "liggend": 407,
+    "bbDrop": 72,
+    "wielbasis": 978,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     166,
+     172
+    ]
+   },
+   "53": {
+    "stack": 542,
+    "reach": 383,
+    "balhoofd": 128,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.7,
+    "zitbuis": 500,
+    "helling": 4.7,
+    "liggend": 407,
+    "bbDrop": 72,
+    "wielbasis": 981,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     170,
+     176
+    ]
+   },
+   "54": {
+    "stack": 551,
+    "reach": 385,
+    "balhoofd": 136,
+    "hoekBalhoofd": 72.8,
+    "hoekZitbuis": 73.4,
+    "zitbuis": 510,
+    "helling": 4.6,
+    "liggend": 408,
+    "bbDrop": 72,
+    "wielbasis": 984,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     174,
+     180
+    ]
+   },
+   "55": {
+    "stack": 562,
+    "reach": 389,
+    "balhoofd": 147,
+    "hoekBalhoofd": 72.8,
+    "hoekZitbuis": 73.4,
+    "zitbuis": 520,
+    "helling": 4.6,
+    "liggend": 408,
+    "bbDrop": 72,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     183
+    ]
+   },
+   "56": {
+    "stack": 570,
+    "reach": 391,
+    "balhoofd": 154,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 73,
+    "zitbuis": 525,
+    "helling": 5.1,
+    "liggend": 409,
+    "bbDrop": 72,
+    "wielbasis": 993,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     180,
+     186
+    ]
+   },
+   "57,5": {
+    "stack": 585,
+    "reach": 397,
+    "balhoofd": 168,
+    "hoekBalhoofd": 73.7,
+    "hoekZitbuis": 73,
+    "zitbuis": 540,
+    "helling": 5,
+    "liggend": 409,
+    "bbDrop": 72,
+    "wielbasis": 998,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     185,
+     192
+    ]
+   },
+   "59,5": {
+    "stack": 613,
+    "reach": 393,
+    "balhoofd": 204,
+    "hoekBalhoofd": 73.4,
+    "hoekZitbuis": 72.4,
+    "zitbuis": 560,
+    "helling": 6.1,
+    "liggend": 409,
+    "bbDrop": 67,
+    "wielbasis": 1009,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     191,
+     198
+    ]
+   },
+   "62": {
+    "stack": 652,
+    "reach": 410,
+    "balhoofd": 244,
+    "hoekBalhoofd": 73.4,
+    "hoekZitbuis": 72,
+    "zitbuis": 600,
+    "helling": 5.9,
+    "liggend": 411,
+    "bbDrop": 67,
+    "wielbasis": 1039,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     198,
+     208
+    ]
+   }
+  }
+ },
+ {
+  "id": "van-rysel-rcr-pro-2024",
+  "merk": "Van Rysel",
+  "naam": "RCR Pro",
+  "jaar": 2024,
+  "type": "Allround / aero",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#e4e6e6",
+  "lak": "satijn",
+  "gewicht": 7.2,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0352,
+   "perGraad": -0.0003
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 509,
+    "reach": 378,
+    "balhoofd": 109,
+    "hoekBalhoofd": 71,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 453,
+    "helling": 8.2,
+    "liggend": 410,
+    "bbDrop": 73,
+    "wielbasis": 980,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     150,
+     160
+    ]
+   },
+   "XS": {
+    "stack": 515,
+    "reach": 382,
+    "balhoofd": 114,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 74,
+    "zitbuis": 463,
+    "helling": 7.8,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 978,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     159,
+     167
+    ]
+   },
+   "S": {
+    "stack": 531,
+    "reach": 386,
+    "balhoofd": 131,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 74,
+    "zitbuis": 473,
+    "helling": 8.4,
+    "liggend": 410,
+    "bbDrop": 67,
+    "wielbasis": 979,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     165,
+     174
+    ]
+   },
+   "M": {
+    "stack": 546,
+    "reach": 388,
+    "balhoofd": 147,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 483,
+    "helling": 9,
+    "liggend": 410,
+    "bbDrop": 67,
+    "wielbasis": 986,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     172,
+     181
+    ]
+   },
+   "L": {
+    "stack": 572,
+    "reach": 396,
+    "balhoofd": 174,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 513,
+    "helling": 8.4,
+    "liggend": 410,
+    "bbDrop": 67,
+    "wielbasis": 1002,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     179,
+     189
+    ]
+   },
+   "XL": {
+    "stack": 596,
+    "reach": 408,
+    "balhoofd": 199,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 543,
+    "helling": 7.6,
+    "liggend": 410,
+    "bbDrop": 67,
+    "wielbasis": 1022,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     187,
+     198
+    ]
+   }
+  }
+ },
+ {
+  "id": "specialized-tarmac-sl8-2024",
+  "merk": "Specialized",
+  "naam": "Tarmac SL8",
+  "jaar": 2024,
+  "type": "Licht race",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#1f6f7a",
+  "lak": "prisma",
+  "gewicht": 6.8,
+  "groep": "Shimano Dura-Ace Di2 of SRAM Red AXS",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0368,
+   "perGraad": -0.00022
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "44": {
+    "stack": 501,
+    "reach": 366,
+    "balhoofd": 99,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 433,
+    "helling": 9.8,
+    "liggend": 410,
+    "bbDrop": 74,
+    "wielbasis": 970,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     150,
+     158
+    ]
+   },
+   "49": {
+    "stack": 514,
+    "reach": 375,
+    "balhoofd": 109,
+    "hoekBalhoofd": 71.75,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 445,
+    "helling": 9.9,
+    "liggend": 410,
+    "bbDrop": 74,
+    "wielbasis": 973,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     157,
+     165
+    ]
+   },
+   "52": {
+    "stack": 527,
+    "reach": 380,
+    "balhoofd": 120,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74,
+    "zitbuis": 456,
+    "helling": 9.9,
+    "liggend": 410,
+    "bbDrop": 74,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     163,
+     171
+    ]
+   },
+   "54": {
+    "stack": 544,
+    "reach": 384,
+    "balhoofd": 137,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 74,
+    "zitbuis": 473,
+    "helling": 9.8,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 978,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     169,
+     178
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 395,
+    "balhoofd": 157,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 494,
+    "helling": 9.7,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 991,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     184
+    ]
+   },
+   "58": {
+    "stack": 591,
+    "reach": 402,
+    "balhoofd": 184,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 515,
+    "helling": 10.1,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 1005,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     180,
+     188
+    ]
+   },
+   "61": {
+    "stack": 612,
+    "reach": 408,
+    "balhoofd": 204,
+    "hoekBalhoofd": 74,
+    "hoekZitbuis": 73,
+    "zitbuis": 545,
+    "helling": 9.1,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 1013,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     188,
+     198
+    ]
+   }
+  }
+ },
+ {
+  "id": "cannondale-supersix-evo-2026",
+  "merk": "Cannondale",
+  "naam": "SuperSix EVO",
+  "jaar": 2026,
+  "type": "Licht race",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#4f7f3a",
+  "lak": "glans",
+  "gewicht": 7.0,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0375,
+   "perGraad": -0.00022
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "44": {
+    "stack": 495,
+    "reach": 373,
+    "balhoofd": 88,
+    "hoekBalhoofd": 70.9,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 400,
+    "helling": 10.5,
+    "liggend": 410,
+    "bbDrop": 74,
+    "wielbasis": 980,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     148,
+     157
+    ]
+   },
+   "48": {
+    "stack": 508,
+    "reach": 376,
+    "balhoofd": 101,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 74,
+    "zitbuis": 429,
+    "helling": 8.7,
+    "liggend": 410,
+    "bbDrop": 74,
+    "wielbasis": 985,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     153,
+     162
+    ]
+   },
+   "50": {
+    "stack": 520,
+    "reach": 379,
+    "balhoofd": 114,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 74,
+    "zitbuis": 448,
+    "helling": 7.9,
+    "liggend": 410,
+    "bbDrop": 74,
+    "wielbasis": 993,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     157,
+     167
+    ]
+   },
+   "52": {
+    "stack": 532,
+    "reach": 383,
+    "balhoofd": 127,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 74,
+    "zitbuis": 467,
+    "helling": 7,
+    "liggend": 410,
+    "bbDrop": 74,
+    "wielbasis": 1000,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     164,
+     173
+    ]
+   },
+   "54": {
+    "stack": 545,
+    "reach": 387,
+    "balhoofd": 143,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 74,
+    "zitbuis": 490,
+    "helling": 5.9,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 1010,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     170,
+     179
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 393,
+    "balhoofd": 160,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 510,
+    "helling": 6,
+    "liggend": 410,
+    "bbDrop": 72,
+    "wielbasis": 994,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     185
+    ]
+   },
+   "58": {
+    "stack": 585,
+    "reach": 398,
+    "balhoofd": 181,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73,
+    "zitbuis": 532,
+    "helling": 5.8,
+    "liggend": 410,
+    "bbDrop": 69,
+    "wielbasis": 1007,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     192
+    ]
+   },
+   "61": {
+    "stack": 615,
+    "reach": 406,
+    "balhoofd": 212,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 72.7,
+    "zitbuis": 570,
+    "helling": 5.1,
+    "liggend": 410,
+    "bbDrop": 69,
+    "wielbasis": 1024,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "canyon-ultimate-cf-slx-2025",
+  "merk": "Canyon",
+  "naam": "Ultimate CF SLX",
+  "jaar": 2025,
+  "type": "Licht race",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#8f1f2b",
+  "lak": "satijn",
+  "gewicht": 7.0,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.041,
+   "perGraad": -0.00012
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "2XS": {
+    "stack": 498,
+    "reach": 372,
+    "balhoofd": 88,
+    "hoekBalhoofd": 70,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 420,
+    "helling": 11,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 975,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     155,
+     166
+    ]
+   },
+   "XS": {
+    "stack": 520,
+    "reach": 378,
+    "balhoofd": 107,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 450,
+    "helling": 9.9,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 979,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     166,
+     172
+    ]
+   },
+   "S": {
+    "stack": 539,
+    "reach": 390,
+    "balhoofd": 121,
+    "hoekBalhoofd": 72.8,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 480,
+    "helling": 8.5,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 982,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     172,
+     178
+    ]
+   },
+   "M": {
+    "stack": 560,
+    "reach": 393,
+    "balhoofd": 142,
+    "hoekBalhoofd": 73.25,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 510,
+    "helling": 7.5,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 988,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     178,
+     184
+    ]
+   },
+   "L": {
+    "stack": 580,
+    "reach": 401,
+    "balhoofd": 162,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 540,
+    "helling": 6.4,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 1003,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     184,
+     190
+    ]
+   },
+   "XL": {
+    "stack": 606,
+    "reach": 419,
+    "balhoofd": 188,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 570,
+    "helling": 5.9,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 1029,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     190,
+     196
+    ]
+   },
+   "2XL": {
+    "stack": 624,
+    "reach": 429,
+    "balhoofd": 206,
+    "hoekBalhoofd": 73.8,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 600,
+    "helling": 4.7,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 1042,
+    "stuurpen": 130,
+    "crank": 175,
+    "lengte": [
+     196,
+     205
+    ]
+   }
+  }
+ },
+ {
+  "id": "canyon-endurace-cf-2025",
+  "merk": "Canyon",
+  "naam": "Endurace CF",
+  "jaar": 2025,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#8296a6",
+  "lak": "satijn",
+  "gewicht": 8.2,
+  "groep": "Shimano 105 Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-grand-prix-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0465,
+   "perGraad": 0.0001
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 548,
+    "reach": 370,
+    "balhoofd": 128,
+    "hoekBalhoofd": 71,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 462,
+    "helling": 11.8,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 989,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     164,
+     172
+    ]
+   },
+   "S": {
+    "stack": 568,
+    "reach": 375,
+    "balhoofd": 145,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 492,
+    "helling": 10.6,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 992,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     178
+    ]
+   },
+   "M": {
+    "stack": 590,
+    "reach": 378,
+    "balhoofd": 164,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 522,
+    "helling": 9.7,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     185
+    ]
+   },
+   "L": {
+    "stack": 611,
+    "reach": 387,
+    "balhoofd": 186,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 552,
+    "helling": 8.6,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 1007,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     184,
+     191
+    ]
+   },
+   "XL": {
+    "stack": 637,
+    "reach": 405,
+    "balhoofd": 212,
+    "hoekBalhoofd": 73.25,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 582,
+    "helling": 7.9,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 1029,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     191,
+     197
+    ]
+   },
+   "2XL": {
+    "stack": 656,
+    "reach": 414,
+    "balhoofd": 232,
+    "hoekBalhoofd": 73.25,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 612,
+    "helling": 6.7,
+    "liggend": 415,
+    "bbDrop": 73,
+    "wielbasis": 1044,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     197,
+     206
+    ]
+   }
+  }
+ },
+ {
+  "id": "cube-nuroad-c62-2026",
+  "merk": "CUBE",
+  "naam": "Nuroad C:62",
+  "jaar": 2026,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#8a7a58",
+  "lak": "satijn",
+  "gewicht": 8.8,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.05,
+   "perGraad": 0.0003
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 520,
+    "reach": 388,
+    "balhoofd": 102,
+    "hoekBalhoofd": 69,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 430,
+    "helling": 11.8,
+    "liggend": 440,
+    "bbDrop": 70,
+    "wielbasis": 1043,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     157,
+     166
+    ]
+   },
+   "S": {
+    "stack": 544,
+    "reach": 388,
+    "balhoofd": 124,
+    "hoekBalhoofd": 70,
+    "hoekZitbuis": 74.7,
+    "zitbuis": 460,
+    "helling": 11.1,
+    "liggend": 440,
+    "bbDrop": 70,
+    "wielbasis": 1044,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     164,
+     173
+    ]
+   },
+   "M": {
+    "stack": 579,
+    "reach": 393,
+    "balhoofd": 155,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 73.9,
+    "zitbuis": 490,
+    "helling": 11.6,
+    "liggend": 440,
+    "bbDrop": 70,
+    "wielbasis": 1046,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     180
+    ]
+   },
+   "L": {
+    "stack": 599,
+    "reach": 392,
+    "balhoofd": 174,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 73,
+    "zitbuis": 510,
+    "helling": 11.6,
+    "liggend": 442,
+    "bbDrop": 70,
+    "wielbasis": 1048,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     178,
+     187
+    ]
+   },
+   "XL": {
+    "stack": 623,
+    "reach": 402,
+    "balhoofd": 197,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73,
+    "zitbuis": 540,
+    "helling": 10.8,
+    "liggend": 442,
+    "bbDrop": 70,
+    "wielbasis": 1060,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     185,
+     198
+    ]
+   }
+  },
+  "wielstraal": 0.356,
+  "bandbreedte": 45
+ },
+ {
+  "id": "canyon-speedmax-cf-slx-2026",
+  "merk": "Canyon",
+  "naam": "Speedmax CF SLX",
+  "jaar": 2026,
+  "type": "Tijdrit / triatlon",
+  "soort": "Tijdrit",
+  "model": "tijdrit",
+  "kleur": "#c23b2e",
+  "lak": "glans",
+  "gewicht": 8.9,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "tijdrit-80-dicht",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0275,
+   "perGraad": -0.0007
+  },
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen tijdritframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "S": {
+    "stack": 470,
+    "reach": 419,
+    "balhoofd": 62,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 81,
+    "zitbuis": 480,
+    "helling": -0.5,
+    "liggend": 420,
+    "bbDrop": 75,
+    "wielbasis": 989,
+    "stuurpen": 60,
+    "crank": 165,
+    "lengte": [
+     160,
+     174
+    ]
+   },
+   "M": {
+    "stack": 481,
+    "reach": 440,
+    "balhoofd": 73,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 81,
+    "zitbuis": 513,
+    "helling": -2.8,
+    "liggend": 420,
+    "bbDrop": 75,
+    "wielbasis": 1013,
+    "stuurpen": 65,
+    "crank": 165,
+    "lengte": [
+     174,
+     186
+    ]
+   },
+   "L": {
+    "stack": 511,
+    "reach": 463,
+    "balhoofd": 105,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 81,
+    "zitbuis": 550,
+    "helling": -3.4,
+    "liggend": 420,
+    "bbDrop": 75,
+    "wielbasis": 1046,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     186,
+     196
+    ]
+   },
+   "XL": {
+    "stack": 542,
+    "reach": 486,
+    "balhoofd": 137,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 81,
+    "zitbuis": 585,
+    "helling": -3.5,
+    "liggend": 420,
+    "bbDrop": 72,
+    "wielbasis": 1078,
+    "stuurpen": 75,
+    "crank": 170,
+    "lengte": [
+     196,
+     206
+    ]
+   }
+  }
+ },
+ {
+  "id": "klassiek-staal",
+  "merk": "Klassiek",
+  "naam": "Stalen racefiets",
+  "jaar": 1985,
+  "type": "Klassiek",
+  "soort": "Klassiek",
+  "model": "staal",
+  "kleur": "#1f6b5c",
+  "lak": "glans",
+  "gewicht": 9.2,
+  "groep": "Commandeurs op de schuine buis",
+  "wielen": "lage-velg-25",
+  "band": "conti-grand-prix-30",
+  "wangkleur": "#b98a5a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.056,
+   "perGraad": 0.0005
+  },
+  "bron": "Geometrie: gangbare maten van een stalen racefiets, geen bestaand merk. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting: ronde buizen, losse kabels en smalle velgen.",
+  "maten": {
+   "50": {
+    "stack": 505,
+    "reach": 368,
+    "balhoofd": 88,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 490,
+    "helling": 0,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 961,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     158,
+     165
+    ]
+   },
+   "52": {
+    "stack": 525,
+    "reach": 373,
+    "balhoofd": 108,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74,
+    "zitbuis": 510,
+    "helling": 0,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 968,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     164,
+     171
+    ]
+   },
+   "54": {
+    "stack": 545,
+    "reach": 379,
+    "balhoofd": 129,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 530,
+    "helling": 0,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     170,
+     177
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 385,
+    "balhoofd": 150,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 550,
+    "helling": 0,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 987,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     183
+    ]
+   },
+   "58": {
+    "stack": 585,
+    "reach": 391,
+    "balhoofd": 171,
+    "hoekBalhoofd": 73,
+    "hoekZitbuis": 73,
+    "zitbuis": 570,
+    "helling": 0,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 999,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     182,
+     189
+    ]
+   },
+   "60": {
+    "stack": 605,
+    "reach": 397,
+    "balhoofd": 192,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73,
+    "zitbuis": 590,
+    "helling": 0,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 1006,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     188,
+     195
+    ]
+   },
+   "62": {
+    "stack": 625,
+    "reach": 403,
+    "balhoofd": 213,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 610,
+    "helling": 0,
+    "liggend": 410,
+    "bbDrop": 70,
+    "wielbasis": 1018,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     194,
+     203
+    ]
+   }
+  },
+  "rem": "velg"
+ },
+ {
+  "id": "merida-reacto-2021",
+  "merk": "Merida",
+  "naam": "Reacto",
+  "jaar": 2021,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#1f2a44",
+  "lak": "glans",
+  "gewicht": 7.6,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.035,
+   "perGraad": -0.00036
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 208 watt bij 45 km/h in de windtunnel van TOUR (model voor de Reacto One). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 516,
+    "reach": 377,
+    "balhoofd": 105,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 470,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 70.0,
+    "wielbasis": 985,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     157,
+     168
+    ]
+   },
+   "XS": {
+    "stack": 528,
+    "reach": 384,
+    "balhoofd": 112,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 70.0,
+    "wielbasis": 982,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     166,
+     173
+    ]
+   },
+   "S": {
+    "stack": 542,
+    "reach": 390,
+    "balhoofd": 129,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 520,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 66.0,
+    "wielbasis": 989,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     171,
+     179
+    ]
+   },
+   "M": {
+    "stack": 557,
+    "reach": 395,
+    "balhoofd": 141,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 540,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 66.0,
+    "wielbasis": 990,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     184
+    ]
+   },
+   "L": {
+    "stack": 571,
+    "reach": 400,
+    "balhoofd": 156,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 560,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 66.0,
+    "wielbasis": 1000,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     182,
+     190
+    ]
+   },
+   "XL": {
+    "stack": 592,
+    "reach": 409,
+    "balhoofd": 176,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 590,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 66.0,
+    "wielbasis": 1009,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     188,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "ridley-noah-2022",
+  "merk": "Ridley",
+  "naam": "Noah Fast Disc",
+  "jaar": 2022,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#b7322c",
+  "lak": "glans",
+  "gewicht": 7.6,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "dt-arc-1100-50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0345,
+   "perGraad": -0.00036
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 493,
+    "reach": 375,
+    "balhoofd": 95,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 430,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 68.0,
+    "wielbasis": 969,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     149,
+     161
+    ]
+   },
+   "XS": {
+    "stack": 516,
+    "reach": 378,
+    "balhoofd": 117,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 455,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 68.0,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     159,
+     168
+    ]
+   },
+   "S": {
+    "stack": 541,
+    "reach": 385,
+    "balhoofd": 140,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 66.0,
+    "wielbasis": 977,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     166,
+     176
+    ]
+   },
+   "M": {
+    "stack": 565,
+    "reach": 393,
+    "balhoofd": 164,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 505,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 66.0,
+    "wielbasis": 987,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     174,
+     183
+    ]
+   },
+   "L": {
+    "stack": 591,
+    "reach": 401,
+    "balhoofd": 194,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 530,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 63.0,
+    "wielbasis": 1007,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     181,
+     191
+    ]
+   },
+   "XL": {
+    "stack": 616,
+    "reach": 409,
+    "balhoofd": 218,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 555,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 63.0,
+    "wielbasis": 1017,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     189,
+     201
+    ]
+   }
+  }
+ },
+ {
+  "id": "orbea-orca-aero-2022",
+  "merk": "Orbea",
+  "naam": "Orca Aero",
+  "jaar": 2022,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#3b3f45",
+  "lak": "prisma",
+  "gewicht": 7.5,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0348,
+   "perGraad": -0.00034
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 496,
+    "reach": 370,
+    "balhoofd": 93,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 459,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 76.0,
+    "wielbasis": 966,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     152,
+     161
+    ]
+   },
+   "49": {
+    "stack": 505,
+    "reach": 376,
+    "balhoofd": 101,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 474,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 76.0,
+    "wielbasis": 971,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     159,
+     166
+    ]
+   },
+   "51": {
+    "stack": 523,
+    "reach": 380,
+    "balhoofd": 117,
+    "hoekBalhoofd": 72.2,
+    "hoekZitbuis": 73.7,
+    "zitbuis": 499,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 76.0,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     164,
+     173
+    ]
+   },
+   "53": {
+    "stack": 542,
+    "reach": 385,
+    "balhoofd": 135,
+    "hoekBalhoofd": 72.8,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 524,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 74.0,
+    "wielbasis": 976,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     171,
+     179
+    ]
+   },
+   "55": {
+    "stack": 562,
+    "reach": 391,
+    "balhoofd": 155,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 544,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 74.0,
+    "wielbasis": 986,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     185
+    ]
+   },
+   "57": {
+    "stack": 580,
+    "reach": 398,
+    "balhoofd": 173,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 73.2,
+    "zitbuis": 564,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 74.0,
+    "wielbasis": 996,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     192
+    ]
+   },
+   "60": {
+    "stack": 606,
+    "reach": 404,
+    "balhoofd": 200,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 73.2,
+    "zitbuis": 589,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 74.0,
+    "wielbasis": 1011,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     202
+    ]
+   }
+  }
+ },
+ {
+  "id": "bmc-timemachine-road-2022",
+  "merk": "BMC",
+  "naam": "Timemachine Road",
+  "jaar": 2022,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#e8e8e4",
+  "lak": "satijn",
+  "gewicht": 7.9,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "dt-arc-1100-50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0352,
+   "perGraad": -0.00034
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 496,
+    "reach": 373,
+    "balhoofd": 88,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 975,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     154,
+     166
+    ]
+   },
+   "51": {
+    "stack": 520,
+    "reach": 381,
+    "balhoofd": 113,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 518,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 991,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     164,
+     174
+    ]
+   },
+   "54": {
+    "stack": 540,
+    "reach": 390,
+    "balhoofd": 135,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 548,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 994,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     172,
+     180
+    ]
+   },
+   "56": {
+    "stack": 555,
+    "reach": 395,
+    "balhoofd": 150,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 568,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1004,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     178,
+     186
+    ]
+   },
+   "58": {
+    "stack": 574,
+    "reach": 405,
+    "balhoofd": 170,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 588,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1020,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     184,
+     193
+    ]
+   },
+   "61": {
+    "stack": 598,
+    "reach": 413,
+    "balhoofd": 196,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 611,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1036,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     191,
+     203
+    ]
+   }
+  }
+ },
+ {
+  "id": "factor-ostro-vam-2022",
+  "merk": "Factor",
+  "naam": "Ostro VAM",
+  "jaar": 2022,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#8fa7a0",
+  "lak": "satijn",
+  "gewicht": 7.0,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0342,
+   "perGraad": -0.00034
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "49": {
+    "stack": 503,
+    "reach": 370,
+    "balhoofd": 112,
+    "hoekBalhoofd": 71.7,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 456,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 72.0,
+    "wielbasis": 968,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     153,
+     164
+    ]
+   },
+   "52": {
+    "stack": 523,
+    "reach": 376,
+    "balhoofd": 131,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 72.0,
+    "wielbasis": 968,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     162,
+     170
+    ]
+   },
+   "54": {
+    "stack": 542,
+    "reach": 384,
+    "balhoofd": 149,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 502,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 70.0,
+    "wielbasis": 982,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     168,
+     177
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 392,
+    "balhoofd": 162,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 525,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 70.0,
+    "wielbasis": 985,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     185
+    ]
+   },
+   "58": {
+    "stack": 587,
+    "reach": 401,
+    "balhoofd": 182,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 548,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 70.0,
+    "wielbasis": 1005,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     192
+    ]
+   },
+   "61": {
+    "stack": 611,
+    "reach": 409,
+    "balhoofd": 205,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 570,
+    "helling": 6,
+    "liggend": 412,
+    "bbDrop": 70.0,
+    "wielbasis": 1023,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     202
+    ]
+   }
+  }
+ },
+ {
+  "id": "wilier-filante-slr-2021",
+  "merk": "Wilier",
+  "naam": "Filante SLR",
+  "jaar": 2021,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#7a1f2b",
+  "lak": "glans",
+  "gewicht": 7.1,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.035,
+   "perGraad": -0.00032
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 505,
+    "reach": 380,
+    "balhoofd": 104,
+    "hoekBalhoofd": 70.8,
+    "hoekZitbuis": 75.2,
+    "zitbuis": 432,
+    "helling": 6,
+    "liggend": 407.0,
+    "bbDrop": 72,
+    "wielbasis": 981,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     152,
+     163
+    ]
+   },
+   "S": {
+    "stack": 521,
+    "reach": 384,
+    "balhoofd": 119,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 462,
+    "helling": 6,
+    "liggend": 407.0,
+    "bbDrop": 72,
+    "wielbasis": 984,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     161,
+     169
+    ]
+   },
+   "M": {
+    "stack": 538,
+    "reach": 388,
+    "balhoofd": 135,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 482,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72,
+    "wielbasis": 990,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     167,
+     174
+    ]
+   },
+   "L": {
+    "stack": 555,
+    "reach": 391,
+    "balhoofd": 154,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 502,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72,
+    "wielbasis": 997,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     172,
+     180
+    ]
+   },
+   "XL": {
+    "stack": 571,
+    "reach": 395,
+    "balhoofd": 166,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 522,
+    "helling": 6,
+    "liggend": 411.0,
+    "bbDrop": 70,
+    "wielbasis": 1002,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     178,
+     185
+    ]
+   },
+   "XXL": {
+    "stack": 587,
+    "reach": 399,
+    "balhoofd": 181,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 542,
+    "helling": 6,
+    "liggend": 411.0,
+    "bbDrop": 70,
+    "wielbasis": 1006,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     193
+    ]
+   }
+  }
+ },
+ {
+  "id": "trek-madone-slr-gen7-2023",
+  "merk": "Trek",
+  "naam": "Madone SLR Gen 7",
+  "jaar": 2023,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#28333f",
+  "lak": "prisma",
+  "gewicht": 7.4,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0336,
+   "perGraad": -0.00038
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 507,
+    "reach": 373,
+    "balhoofd": 100,
+    "hoekBalhoofd": 72.1,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 424,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 972,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     151,
+     162
+    ]
+   },
+   "50": {
+    "stack": 521,
+    "reach": 378,
+    "balhoofd": 111,
+    "hoekBalhoofd": 72.1,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 453,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 974,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     160,
+     168
+    ]
+   },
+   "52": {
+    "stack": 533,
+    "reach": 383,
+    "balhoofd": 121,
+    "hoekBalhoofd": 72.8,
+    "hoekZitbuis": 74.2,
+    "zitbuis": 483,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 977,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     166,
+     172
+    ]
+   },
+   "54": {
+    "stack": 541,
+    "reach": 386,
+    "balhoofd": 131,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.7,
+    "zitbuis": 496,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 981,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     170,
+     177
+    ]
+   },
+   "56": {
+    "stack": 563,
+    "reach": 391,
+    "balhoofd": 151,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.3,
+    "zitbuis": 525,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 983,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     184
+    ]
+   },
+   "58": {
+    "stack": 581,
+    "reach": 396,
+    "balhoofd": 171,
+    "hoekBalhoofd": 73.8,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 553,
+    "helling": 6,
+    "liggend": 411.0,
+    "bbDrop": 68.0,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     182,
+     190
+    ]
+   },
+   "60": {
+    "stack": 601,
+    "reach": 399,
+    "balhoofd": 191,
+    "hoekBalhoofd": 73.9,
+    "hoekZitbuis": 72.8,
+    "zitbuis": 573,
+    "helling": 6,
+    "liggend": 411.0,
+    "bbDrop": 68.0,
+    "wielbasis": 1001,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     188,
+     196
+    ]
+   },
+   "62": {
+    "stack": 620,
+    "reach": 403,
+    "balhoofd": 211,
+    "hoekBalhoofd": 73.9,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 593,
+    "helling": 6,
+    "liggend": 412.0,
+    "bbDrop": 68.0,
+    "wielbasis": 1010,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     194,
+     204
+    ]
+   }
+  }
+ },
+ {
+  "id": "3t-strada-2023",
+  "merk": "3T",
+  "naam": "Strada",
+  "jaar": 2023,
+  "type": "Aero",
+  "soort": "Aero",
+  "model": "aerorace",
+  "kleur": "#d8b24a",
+  "lak": "glans",
+  "gewicht": 7.8,
+  "groep": "SRAM Force AXS",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0355,
+   "perGraad": -0.0003
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 501,
+    "reach": 349,
+    "balhoofd": 119,
+    "hoekBalhoofd": 69.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 487,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 71.0,
+    "wielbasis": 972,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     152,
+     163
+    ]
+   },
+   "S": {
+    "stack": 507,
+    "reach": 369,
+    "balhoofd": 119,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 71.0,
+    "wielbasis": 979,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     161,
+     169
+    ]
+   },
+   "M": {
+    "stack": 536,
+    "reach": 381,
+    "balhoofd": 143,
+    "hoekBalhoofd": 72.7,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 506,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 71.0,
+    "wielbasis": 985,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     167,
+     177
+    ]
+   },
+   "L": {
+    "stack": 565,
+    "reach": 393,
+    "balhoofd": 172,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 518,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 71.0,
+    "wielbasis": 1001,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     185
+    ]
+   },
+   "XL": {
+    "stack": 594,
+    "reach": 405,
+    "balhoofd": 202,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 533,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 71.0,
+    "wielbasis": 1011,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     195
+    ]
+   }
+  }
+ },
+ {
+  "id": "specialized-allez-sprint-2022",
+  "merk": "Specialized",
+  "naam": "Allez Sprint",
+  "jaar": 2022,
+  "type": "Aero, aluminium",
+  "soort": "Aero",
+  "model": "agree",
+  "kleur": "#c8452f",
+  "lak": "glans",
+  "gewicht": 8.2,
+  "groep": "SRAM Rival AXS",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0385,
+   "perGraad": -0.00022
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "49": {
+    "stack": 508,
+    "reach": 378,
+    "balhoofd": 105,
+    "hoekBalhoofd": 71.75,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 470,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.0,
+    "wielbasis": 974,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     156,
+     166
+    ]
+   },
+   "52": {
+    "stack": 520,
+    "reach": 383,
+    "balhoofd": 115,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 495,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.0,
+    "wielbasis": 976,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     164,
+     171
+    ]
+   },
+   "54": {
+    "stack": 537,
+    "reach": 387,
+    "balhoofd": 133,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 510,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 979,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     169,
+     177
+    ]
+   },
+   "56": {
+    "stack": 558,
+    "reach": 398,
+    "balhoofd": 153,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 530,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     185
+    ]
+   },
+   "58": {
+    "stack": 584,
+    "reach": 405,
+    "balhoofd": 180,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 550,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1006,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     192
+    ]
+   },
+   "61": {
+    "stack": 605,
+    "reach": 411,
+    "balhoofd": 200,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 570,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1013,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     201
+    ]
+   }
+  }
+ },
+ {
+  "id": "enve-melee-2023",
+  "merk": "ENVE",
+  "naam": "Melee",
+  "jaar": 2023,
+  "type": "Allround",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#4d5a57",
+  "lak": "satijn",
+  "gewicht": 7.1,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.037,
+   "perGraad": -0.00026
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 507,
+    "reach": 370,
+    "balhoofd": 105,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 75.0,
+    "zitbuis": 431,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 75.0,
+    "wielbasis": 980,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     151,
+     162
+    ]
+   },
+   "50": {
+    "stack": 524,
+    "reach": 376,
+    "balhoofd": 120,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 452,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 75.0,
+    "wielbasis": 983,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     160,
+     168
+    ]
+   },
+   "52": {
+    "stack": 538,
+    "reach": 382,
+    "balhoofd": 130,
+    "hoekBalhoofd": 72.2,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 471,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 75.0,
+    "wielbasis": 982,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     166,
+     172
+    ]
+   },
+   "54": {
+    "stack": 551,
+    "reach": 387,
+    "balhoofd": 145,
+    "hoekBalhoofd": 72.4,
+    "hoekZitbuis": 73.8,
+    "zitbuis": 485,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 73.0,
+    "wielbasis": 991,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     170,
+     178
+    ]
+   },
+   "56": {
+    "stack": 569,
+    "reach": 394,
+    "balhoofd": 160,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 510,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 73.0,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     185
+    ]
+   },
+   "58": {
+    "stack": 586,
+    "reach": 401,
+    "balhoofd": 180,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.2,
+    "zitbuis": 572,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 71.0,
+    "wielbasis": 1006,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     192
+    ]
+   },
+   "60": {
+    "stack": 608,
+    "reach": 409,
+    "balhoofd": 200,
+    "hoekBalhoofd": 73.7,
+    "hoekZitbuis": 72.8,
+    "zitbuis": 552,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 71.0,
+    "wielbasis": 1012,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "colnago-v4rs-2023",
+  "merk": "Colnago",
+  "naam": "V4Rs",
+  "jaar": 2023,
+  "type": "Allround",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#2456a8",
+  "lak": "glans",
+  "gewicht": 7.2,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0372,
+   "perGraad": -0.00026
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "420": {
+    "stack": 510,
+    "reach": 370,
+    "balhoofd": 103,
+    "hoekBalhoofd": 70.6,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 450,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72.0,
+    "wielbasis": 976,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     154,
+     163
+    ]
+   },
+   "455": {
+    "stack": 522,
+    "reach": 375,
+    "balhoofd": 114,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 75.0,
+    "zitbuis": 462,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72.0,
+    "wielbasis": 981,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     161,
+     168
+    ]
+   },
+   "485": {
+    "stack": 539,
+    "reach": 383,
+    "balhoofd": 130,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 479,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72.0,
+    "wielbasis": 990,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     166,
+     174
+    ]
+   },
+   "510": {
+    "stack": 557,
+    "reach": 388,
+    "balhoofd": 148,
+    "hoekBalhoofd": 71.8,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 497,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72.0,
+    "wielbasis": 999,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     172,
+     180
+    ]
+   },
+   "530": {
+    "stack": 575,
+    "reach": 395,
+    "balhoofd": 164,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 515,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1004,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     178,
+     185
+    ]
+   },
+   "550": {
+    "stack": 593,
+    "reach": 403,
+    "balhoofd": 181,
+    "hoekBalhoofd": 72.9,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 533,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1014,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     191
+    ]
+   },
+   "570": {
+    "stack": 612,
+    "reach": 410,
+    "balhoofd": 200,
+    "hoekBalhoofd": 73.1,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 552,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1025,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     189,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "cervelo-soloist-2023",
+  "merk": "Cervélo",
+  "naam": "Soloist",
+  "jaar": 2023,
+  "type": "Allround",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#b9c4c0",
+  "lak": "satijn",
+  "gewicht": 7.9,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0378,
+   "perGraad": -0.00026
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "48": {
+    "stack": 491,
+    "reach": 365,
+    "balhoofd": 86,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 433,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.5,
+    "wielbasis": 972,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     148,
+     161
+    ]
+   },
+   "51": {
+    "stack": 515,
+    "reach": 374,
+    "balhoofd": 106,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 483,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.5,
+    "wielbasis": 974,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     159,
+     170
+    ]
+   },
+   "54": {
+    "stack": 540,
+    "reach": 383,
+    "balhoofd": 130,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 507,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 977,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     168,
+     178
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 392,
+    "balhoofd": 156,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 531,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 994,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     185
+    ]
+   },
+   "58": {
+    "stack": 590,
+    "reach": 401,
+    "balhoofd": 184,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 555,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.5,
+    "wielbasis": 1011,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     193
+    ]
+   },
+   "61": {
+    "stack": 615,
+    "reach": 410,
+    "balhoofd": 211,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 579,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.5,
+    "wielbasis": 1028,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     191,
+     203
+    ]
+   }
+  }
+ },
+ {
+  "id": "bmc-teammachine-sl-2021",
+  "merk": "BMC",
+  "naam": "Teammachine SLR",
+  "jaar": 2021,
+  "type": "Allround",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#c23a2c",
+  "lak": "glans",
+  "gewicht": 7.1,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0385,
+   "perGraad": -0.0002
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 506,
+    "reach": 367,
+    "balhoofd": 110,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 423,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 968,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     150,
+     163
+    ]
+   },
+   "51": {
+    "stack": 530,
+    "reach": 377,
+    "balhoofd": 130,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 468,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 986,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     161,
+     172
+    ]
+   },
+   "54": {
+    "stack": 550,
+    "reach": 386,
+    "balhoofd": 145,
+    "hoekBalhoofd": 72.3,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 504,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 989,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     170,
+     178
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 392,
+    "balhoofd": 165,
+    "hoekBalhoofd": 72.3,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 524,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 1000,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     184
+    ]
+   },
+   "58": {
+    "stack": 584,
+    "reach": 401,
+    "balhoofd": 184,
+    "hoekBalhoofd": 72.3,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 545,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 1015,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     182,
+     191
+    ]
+   },
+   "61": {
+    "stack": 608,
+    "reach": 409,
+    "balhoofd": 210,
+    "hoekBalhoofd": 72.3,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 574,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 1030,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     189,
+     201
+    ]
+   }
+  }
+ },
+ {
+  "id": "specialized-tarmac-sl7-2021",
+  "merk": "Specialized",
+  "naam": "Tarmac SL7",
+  "jaar": 2021,
+  "type": "Allround",
+  "soort": "Allround",
+  "model": "agree",
+  "kleur": "#6d7fa0",
+  "lak": "prisma",
+  "gewicht": 6.9,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.037,
+   "perGraad": -0.00026
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "44": {
+    "stack": 491,
+    "reach": 369,
+    "balhoofd": 93,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 435,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.0,
+    "wielbasis": 970,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     149,
+     159
+    ]
+   },
+   "49": {
+    "stack": 504,
+    "reach": 378,
+    "balhoofd": 102,
+    "hoekBalhoofd": 71.75,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 447,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.0,
+    "wielbasis": 973,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     157,
+     163
+    ]
+   },
+   "52": {
+    "stack": 517,
+    "reach": 383,
+    "balhoofd": 113,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 458,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.0,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     161,
+     168
+    ]
+   },
+   "54": {
+    "stack": 534,
+    "reach": 387,
+    "balhoofd": 131,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 475,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 978,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     166,
+     174
+    ]
+   },
+   "56": {
+    "stack": 555,
+    "reach": 398,
+    "balhoofd": 151,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 496,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 991,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     172,
+     181
+    ]
+   },
+   "58": {
+    "stack": 581,
+    "reach": 405,
+    "balhoofd": 178,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 517,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1006,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     179,
+     189
+    ]
+   },
+   "61": {
+    "stack": 602,
+    "reach": 411,
+    "balhoofd": 198,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 547,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1013,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     187,
+     198
+    ]
+   }
+  }
+ },
+ {
+  "id": "merida-scultura-2022",
+  "merk": "Merida",
+  "naam": "Scultura",
+  "jaar": 2022,
+  "type": "Lichte racefiets",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#2c8a8f",
+  "lak": "glans",
+  "gewicht": 7.0,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0405,
+   "perGraad": -0.00016
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 517,
+    "reach": 377,
+    "balhoofd": 105,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 435,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70.0,
+    "wielbasis": 985,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     155,
+     164
+    ]
+   },
+   "XS": {
+    "stack": 517,
+    "reach": 383,
+    "balhoofd": 112,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 458,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70.0,
+    "wielbasis": 982,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     162,
+     169
+    ]
+   },
+   "S": {
+    "stack": 542,
+    "reach": 390,
+    "balhoofd": 128,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 481,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70.0,
+    "wielbasis": 989,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     167,
+     175
+    ]
+   },
+   "M": {
+    "stack": 557,
+    "reach": 395,
+    "balhoofd": 140,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 501,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70.0,
+    "wielbasis": 990,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     173,
+     180
+    ]
+   },
+   "L": {
+    "stack": 571,
+    "reach": 400,
+    "balhoofd": 155,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 521,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1000,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     178,
+     187
+    ]
+   },
+   "XL": {
+    "stack": 593,
+    "reach": 409,
+    "balhoofd": 176,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 550,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1010,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     185,
+     197
+    ]
+   }
+  }
+ },
+ {
+  "id": "orbea-orca-2024",
+  "merk": "Orbea",
+  "naam": "Orca",
+  "jaar": 2024,
+  "type": "Lichte racefiets",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#7d4a9c",
+  "lak": "prisma",
+  "gewicht": 6.9,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.041,
+   "perGraad": -0.00014
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2024); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 506,
+    "reach": 370,
+    "balhoofd": 110,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 440,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72,
+    "wielbasis": 972,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     152,
+     162
+    ]
+   },
+   "49": {
+    "stack": 515,
+    "reach": 375,
+    "balhoofd": 118,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 460,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72,
+    "wielbasis": 975,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     160,
+     167
+    ]
+   },
+   "51": {
+    "stack": 533,
+    "reach": 380,
+    "balhoofd": 135,
+    "hoekBalhoofd": 52.2,
+    "hoekZitbuis": 73.7,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72,
+    "wielbasis": 1199,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     165,
+     173
+    ]
+   },
+   "53": {
+    "stack": 552,
+    "reach": 385,
+    "balhoofd": 153,
+    "hoekBalhoofd": 72.8,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 72,
+    "wielbasis": 981,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     171,
+     179
+    ]
+   },
+   "55": {
+    "stack": 572,
+    "reach": 391,
+    "balhoofd": 173,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 520,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70,
+    "wielbasis": 991,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     185
+    ]
+   },
+   "57": {
+    "stack": 590,
+    "reach": 398,
+    "balhoofd": 191,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 73.2,
+    "zitbuis": 540,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70,
+    "wielbasis": 1002,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     183,
+     192
+    ]
+   },
+   "60": {
+    "stack": 616,
+    "reach": 404,
+    "balhoofd": 218,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 73.2,
+    "zitbuis": 570,
+    "helling": 6,
+    "liggend": 408.0,
+    "bbDrop": 70,
+    "wielbasis": 1016,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     190,
+     202
+    ]
+   }
+  }
+ },
+ {
+  "id": "scott-addict-rc-2022",
+  "merk": "Scott",
+  "naam": "Addict RC",
+  "jaar": 2022,
+  "type": "Lichte racefiets",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#38423d",
+  "lak": "satijn",
+  "gewicht": 6.9,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0402,
+   "perGraad": -0.00016
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 504,
+    "reach": 380,
+    "balhoofd": 97,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 470,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 988,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     155,
+     165
+    ]
+   },
+   "XS": {
+    "stack": 511,
+    "reach": 388,
+    "balhoofd": 102,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 490,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 994,
+    "stuurpen": 100,
+    "crank": 165,
+    "lengte": [
+     163,
+     170
+    ]
+   },
+   "S": {
+    "stack": 526,
+    "reach": 389,
+    "balhoofd": 115,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 520,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 991,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     168,
+     176
+    ]
+   },
+   "M": {
+    "stack": 548,
+    "reach": 390,
+    "balhoofd": 135,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.6,
+    "zitbuis": 540,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     174,
+     182
+    ]
+   },
+   "L": {
+    "stack": 568,
+    "reach": 395,
+    "balhoofd": 155,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.3,
+    "zitbuis": 560,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1000,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     180,
+     188
+    ]
+   },
+   "XL": {
+    "stack": 588,
+    "reach": 400,
+    "balhoofd": 175,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 580,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1008,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     186,
+     195
+    ]
+   },
+   "XXL": {
+    "stack": 606,
+    "reach": 410,
+    "balhoofd": 193,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 610,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1023,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     193,
+     204
+    ]
+   }
+  }
+ },
+ {
+  "id": "specialized-aethos-2021",
+  "merk": "Specialized",
+  "naam": "Aethos",
+  "jaar": 2020,
+  "type": "Lichte racefiets",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#a9763b",
+  "lak": "glans",
+  "gewicht": 6.2,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0435,
+   "perGraad": -4e-05
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2020); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "49": {
+    "stack": 514,
+    "reach": 375,
+    "balhoofd": 109,
+    "hoekBalhoofd": 71.75,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 447,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.0,
+    "wielbasis": 973,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     155,
+     165
+    ]
+   },
+   "52": {
+    "stack": 527,
+    "reach": 380,
+    "balhoofd": 120,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 458,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.0,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     163,
+     169
+    ]
+   },
+   "54": {
+    "stack": 544,
+    "reach": 384,
+    "balhoofd": 137,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 475,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 978,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     167,
+     175
+    ]
+   },
+   "56": {
+    "stack": 565,
+    "reach": 395,
+    "balhoofd": 157,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 496,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 991,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     173,
+     183
+    ]
+   },
+   "58": {
+    "stack": 591,
+    "reach": 402,
+    "balhoofd": 184,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 517,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1006,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     181,
+     190
+    ]
+   },
+   "61": {
+    "stack": 612,
+    "reach": 408,
+    "balhoofd": 204,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 547,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1013,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     188,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "rose-xlite-2022",
+  "merk": "ROSE",
+  "naam": "X-LITE SIX",
+  "jaar": 2022,
+  "type": "Lichte racefiets",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#d2d6d8",
+  "lak": "satijn",
+  "gewicht": 6.8,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0405,
+   "perGraad": -0.00016
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "50": {
+    "stack": 520,
+    "reach": 373,
+    "balhoofd": 125,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 430,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 978,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     154,
+     166
+    ]
+   },
+   "53": {
+    "stack": 538,
+    "reach": 380,
+    "balhoofd": 140,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 460,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 982,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     164,
+     172
+    ]
+   },
+   "55": {
+    "stack": 555,
+    "reach": 386,
+    "balhoofd": 155,
+    "hoekBalhoofd": 72.75,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 986,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     170,
+     178
+    ]
+   },
+   "57": {
+    "stack": 572,
+    "reach": 394,
+    "balhoofd": 170,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     184
+    ]
+   },
+   "59": {
+    "stack": 591,
+    "reach": 402,
+    "balhoofd": 190,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 525,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 1006,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     182,
+     191
+    ]
+   },
+   "62": {
+    "stack": 611,
+    "reach": 416,
+    "balhoofd": 210,
+    "hoekBalhoofd": 73.75,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 560,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.0,
+    "wielbasis": 1023,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     189,
+     202
+    ]
+   }
+  }
+ },
+ {
+  "id": "bianchi-specialissima-2021",
+  "merk": "Bianchi",
+  "naam": "Specialissima",
+  "jaar": 2021,
+  "type": "Lichte racefiets",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#8fd6c4",
+  "lak": "glans",
+  "gewicht": 6.8,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0425,
+   "perGraad": -8e-05
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "470": {
+    "stack": 500,
+    "reach": 375,
+    "balhoofd": 105,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 420,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 68.0,
+    "wielbasis": 979,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     150,
+     160
+    ]
+   },
+   "500": {
+    "stack": 508,
+    "reach": 383,
+    "balhoofd": 110,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 450,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 68.0,
+    "wielbasis": 981,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     158,
+     166
+    ]
+   },
+   "530": {
+    "stack": 524,
+    "reach": 383,
+    "balhoofd": 125,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 68.0,
+    "wielbasis": 983,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     164,
+     171
+    ]
+   },
+   "550": {
+    "stack": 540,
+    "reach": 388,
+    "balhoofd": 140,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 68.0,
+    "wielbasis": 988,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     169,
+     176
+    ]
+   },
+   "570": {
+    "stack": 556,
+    "reach": 393,
+    "balhoofd": 155,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 68.0,
+    "wielbasis": 994,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     174,
+     181
+    ]
+   },
+   "590": {
+    "stack": 575,
+    "reach": 398,
+    "balhoofd": 175,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 540,
+    "helling": 6,
+    "liggend": 412.0,
+    "bbDrop": 68.0,
+    "wielbasis": 1005,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     179,
+     188
+    ]
+   },
+   "610": {
+    "stack": 595,
+    "reach": 398,
+    "balhoofd": 195,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 560,
+    "helling": 6,
+    "liggend": 413.0,
+    "bbDrop": 68.0,
+    "wielbasis": 1010,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     186,
+     196
+    ]
+   }
+  }
+ },
+ {
+  "id": "cervelo-r5-2022",
+  "merk": "Cervélo",
+  "naam": "R5",
+  "jaar": 2022,
+  "type": "Lichte racefiets",
+  "soort": "Licht",
+  "model": "klim",
+  "kleur": "#1f3c36",
+  "lak": "satijn",
+  "gewicht": 6.8,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "newmen-advanced-a50",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0408,
+   "perGraad": -0.00014
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "48": {
+    "stack": 497,
+    "reach": 363,
+    "balhoofd": 93,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 403,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.5,
+    "wielbasis": 972,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     146,
+     158
+    ]
+   },
+   "51": {
+    "stack": 522,
+    "reach": 371,
+    "balhoofd": 114,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 434,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 74.5,
+    "wielbasis": 974,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     156,
+     167
+    ]
+   },
+   "54": {
+    "stack": 547,
+    "reach": 380,
+    "balhoofd": 137,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 463,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 977,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     165,
+     175
+    ]
+   },
+   "56": {
+    "stack": 572,
+    "reach": 389,
+    "balhoofd": 163,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 486,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 72.0,
+    "wielbasis": 994,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     173,
+     182
+    ]
+   },
+   "58": {
+    "stack": 597,
+    "reach": 398,
+    "balhoofd": 192,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 503,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.5,
+    "wielbasis": 1011,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     180,
+     190
+    ]
+   },
+   "61": {
+    "stack": 622,
+    "reach": 407,
+    "balhoofd": 218,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 526,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 69.5,
+    "wielbasis": 1028,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     188,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "trek-domane-slr-2023",
+  "merk": "Trek",
+  "naam": "Domane SLR",
+  "jaar": 2023,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#365c45",
+  "lak": "glans",
+  "gewicht": 7.9,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0425,
+   "perGraad": -0.00012
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "44": {
+    "stack": 510,
+    "reach": 360,
+    "balhoofd": 95,
+    "hoekBalhoofd": 70.3,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 390,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 983,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     144,
+     155
+    ]
+   },
+   "47": {
+    "stack": 527,
+    "reach": 364,
+    "balhoofd": 110,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 420,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 986,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     153,
+     161
+    ]
+   },
+   "50": {
+    "stack": 546,
+    "reach": 368,
+    "balhoofd": 130,
+    "hoekBalhoofd": 71.1,
+    "hoekZitbuis": 74.6,
+    "zitbuis": 450,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 996,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     159,
+     167
+    ]
+   },
+   "52": {
+    "stack": 561,
+    "reach": 371,
+    "balhoofd": 145,
+    "hoekBalhoofd": 71.3,
+    "hoekZitbuis": 74.2,
+    "zitbuis": 475,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1003,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     165,
+     172
+    ]
+   },
+   "54": {
+    "stack": 575,
+    "reach": 374,
+    "balhoofd": 160,
+    "hoekBalhoofd": 71.3,
+    "hoekZitbuis": 73.7,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1008,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     170,
+     178
+    ]
+   },
+   "56": {
+    "stack": 591,
+    "reach": 377,
+    "balhoofd": 175,
+    "hoekBalhoofd": 71.9,
+    "hoekZitbuis": 73.3,
+    "zitbuis": 525,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 78.0,
+    "wielbasis": 1010,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     176,
+     184
+    ]
+   },
+   "58": {
+    "stack": 611,
+    "reach": 380,
+    "balhoofd": 195,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 548,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 78.0,
+    "wielbasis": 1022,
+    "stuurpen": 90,
+    "crank": 175,
+    "lengte": [
+     182,
+     190
+    ]
+   },
+   "60": {
+    "stack": 632,
+    "reach": 383,
+    "balhoofd": 220,
+    "hoekBalhoofd": 72.1,
+    "hoekZitbuis": 72.8,
+    "zitbuis": 567,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1032,
+    "stuurpen": 90,
+    "crank": 175,
+    "lengte": [
+     188,
+     196
+    ]
+   },
+   "62": {
+    "stack": 656,
+    "reach": 386,
+    "balhoofd": 245,
+    "hoekBalhoofd": 72.1,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 586,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1042,
+    "stuurpen": 90,
+    "crank": 175,
+    "lengte": [
+     194,
+     205
+    ]
+   }
+  }
+ },
+ {
+  "id": "specialized-roubaix-2019",
+  "merk": "Specialized",
+  "naam": "Roubaix",
+  "jaar": 2019,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#d6632d",
+  "lak": "satijn",
+  "gewicht": 8.2,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.043,
+   "perGraad": -0.0001
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2019); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "44": {
+    "stack": 540,
+    "reach": 353,
+    "balhoofd": 90,
+    "hoekBalhoofd": 70.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 410,
+    "helling": 6,
+    "liggend": 413.0,
+    "bbDrop": 77.5,
+    "wielbasis": 981,
+    "stuurpen": 70,
+    "crank": 170,
+    "lengte": [
+     150,
+     160
+    ]
+   },
+   "49": {
+    "stack": 555,
+    "reach": 363,
+    "balhoofd": 100,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 410,
+    "helling": 6,
+    "liggend": 413.0,
+    "bbDrop": 77.5,
+    "wielbasis": 982,
+    "stuurpen": 70,
+    "crank": 170,
+    "lengte": [
+     158,
+     166
+    ]
+   },
+   "52": {
+    "stack": 570,
+    "reach": 368,
+    "balhoofd": 112,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 446,
+    "helling": 6,
+    "liggend": 413.0,
+    "bbDrop": 77.5,
+    "wielbasis": 986,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     164,
+     172
+    ]
+   },
+   "54": {
+    "stack": 585,
+    "reach": 376,
+    "balhoofd": 125,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 465,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 76.0,
+    "wielbasis": 988,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     170,
+     177
+    ]
+   },
+   "56": {
+    "stack": 605,
+    "reach": 384,
+    "balhoofd": 143,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 485,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 76.0,
+    "wielbasis": 996,
+    "stuurpen": 90,
+    "crank": 175,
+    "lengte": [
+     175,
+     184
+    ]
+   },
+   "58": {
+    "stack": 630,
+    "reach": 392,
+    "balhoofd": 170,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 505,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 74.5,
+    "wielbasis": 1014,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     182,
+     194
+    ]
+   },
+   "61": {
+    "stack": 665,
+    "reach": 398,
+    "balhoofd": 205,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 547,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 74.5,
+    "wielbasis": 1024,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     192,
+     201
+    ]
+   },
+   "64": {
+    "stack": 675,
+    "reach": 404,
+    "balhoofd": 215,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 568,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 74.5,
+    "wielbasis": 1033,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     199,
+     209
+    ]
+   }
+  }
+ },
+ {
+  "id": "giant-defy-advanced-pro-2023",
+  "merk": "Giant",
+  "naam": "Defy Advanced Pro",
+  "jaar": 2023,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#4b6ea8",
+  "lak": "glans",
+  "gewicht": 7.8,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0422,
+   "perGraad": -0.00012
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "S": {
+    "stack": 546,
+    "reach": 374,
+    "balhoofd": 153,
+    "hoekBalhoofd": 71.8,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 445,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 75.0,
+    "wielbasis": 995,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     157,
+     169
+    ]
+   },
+   "M": {
+    "stack": 567,
+    "reach": 377,
+    "balhoofd": 163,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 75.0,
+    "wielbasis": 998,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     167,
+     176
+    ]
+   },
+   "ML": {
+    "stack": 586,
+    "reach": 381,
+    "balhoofd": 181,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 515,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1010,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     174,
+     182
+    ]
+   },
+   "L": {
+    "stack": 605,
+    "reach": 390,
+    "balhoofd": 200,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 535,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1025,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     180,
+     189
+    ]
+   },
+   "XL": {
+    "stack": 624,
+    "reach": 398,
+    "balhoofd": 218,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 565,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1040,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     187,
+     199
+    ]
+   }
+  }
+ },
+ {
+  "id": "cannondale-synapse-carbon-2022",
+  "merk": "Cannondale",
+  "naam": "Synapse Carbon",
+  "jaar": 2022,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#8d2f35",
+  "lak": "satijn",
+  "gewicht": 8.3,
+  "groep": "Shimano 105 Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0425,
+   "perGraad": -0.00012
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "48": {
+    "stack": 530,
+    "reach": 371,
+    "balhoofd": 109,
+    "hoekBalhoofd": 71.3,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 407,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 991,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     150,
+     162
+    ]
+   },
+   "51": {
+    "stack": 550,
+    "reach": 376,
+    "balhoofd": 130,
+    "hoekBalhoofd": 71.4,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 443,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1002,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     160,
+     170
+    ]
+   },
+   "54": {
+    "stack": 570,
+    "reach": 381,
+    "balhoofd": 143,
+    "hoekBalhoofd": 73.1,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 480,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 73.0,
+    "wielbasis": 987,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     168,
+     177
+    ]
+   },
+   "56": {
+    "stack": 590,
+    "reach": 387,
+    "balhoofd": 164,
+    "hoekBalhoofd": 73.2,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 520,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 73.0,
+    "wielbasis": 998,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     185
+    ]
+   },
+   "58": {
+    "stack": 610,
+    "reach": 393,
+    "balhoofd": 187,
+    "hoekBalhoofd": 73.3,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 550,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1011,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     183,
+     193
+    ]
+   },
+   "61": {
+    "stack": 640,
+    "reach": 402,
+    "balhoofd": 218,
+    "hoekBalhoofd": 73.4,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 590,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 70.0,
+    "wielbasis": 1028,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     191,
+     204
+    ]
+   }
+  }
+ },
+ {
+  "id": "van-rysel-ncr-cf-2023",
+  "merk": "Van Rysel",
+  "naam": "NCR CF",
+  "jaar": 2023,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#5a6b7a",
+  "lak": "satijn",
+  "gewicht": 8.6,
+  "groep": "SRAM Rival AXS",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0432,
+   "perGraad": -0.0001
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 509,
+    "reach": 364,
+    "balhoofd": 97,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 475,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 73.0,
+    "wielbasis": 973,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     151,
+     161
+    ]
+   },
+   "XS": {
+    "stack": 515,
+    "reach": 382,
+    "balhoofd": 102,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 485,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 70.3,
+    "wielbasis": 986,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     159,
+     166
+    ]
+   },
+   "S": {
+    "stack": 529,
+    "reach": 382,
+    "balhoofd": 117,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 505,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 67.0,
+    "wielbasis": 987,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     164,
+     171
+    ]
+   },
+   "M": {
+    "stack": 548,
+    "reach": 393,
+    "balhoofd": 137,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 515,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 67.0,
+    "wielbasis": 989,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     169,
+     177
+    ]
+   },
+   "L": {
+    "stack": 573,
+    "reach": 396,
+    "balhoofd": 162,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 535,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 67.0,
+    "wielbasis": 1011,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     184
+    ]
+   },
+   "XL": {
+    "stack": 596,
+    "reach": 403,
+    "balhoofd": 187,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 555,
+    "helling": 6,
+    "liggend": 418.0,
+    "bbDrop": 67.0,
+    "wielbasis": 1024,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     182,
+     193
+    ]
+   }
+  }
+ },
+ {
+  "id": "focus-paralane-2021",
+  "merk": "Focus",
+  "naam": "Paralane",
+  "jaar": 2021,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#25282b",
+  "lak": "satijn",
+  "gewicht": 8.4,
+  "groep": "Shimano Ultegra Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0435,
+   "perGraad": -8e-05
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 534,
+    "reach": 359,
+    "balhoofd": 120,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 455,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 974,
+    "stuurpen": 70,
+    "crank": 170,
+    "lengte": [
+     154,
+     166
+    ]
+   },
+   "S": {
+    "stack": 564,
+    "reach": 369,
+    "balhoofd": 150,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 485,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 990,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     164,
+     174
+    ]
+   },
+   "M": {
+    "stack": 580,
+    "reach": 375,
+    "balhoofd": 165,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 515,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 996,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     172,
+     180
+    ]
+   },
+   "L": {
+    "stack": 594,
+    "reach": 384,
+    "balhoofd": 180,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 535,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1010,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     178,
+     186
+    ]
+   },
+   "XL": {
+    "stack": 615,
+    "reach": 394,
+    "balhoofd": 200,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 555,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1021,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     184,
+     193
+    ]
+   },
+   "XXL": {
+    "stack": 630,
+    "reach": 404,
+    "balhoofd": 215,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 595,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1036,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     191,
+     203
+    ]
+   }
+  }
+ },
+ {
+  "id": "ridley-fenix-2023",
+  "merk": "Ridley",
+  "naam": "Fenix Disc",
+  "jaar": 2023,
+  "type": "Endurance",
+  "soort": "Endurance",
+  "model": "attain",
+  "kleur": "#c3c7c4",
+  "lak": "glans",
+  "gewicht": 8.4,
+  "groep": "Shimano 105 Di2",
+  "wielen": "newmen-evolution-sl-r35",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0432,
+   "perGraad": -0.0001
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 517,
+    "reach": 377,
+    "balhoofd": 117,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 464,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 68.0,
+    "wielbasis": 975,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     153,
+     165
+    ]
+   },
+   "S": {
+    "stack": 541,
+    "reach": 385,
+    "balhoofd": 140,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 492,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 66.0,
+    "wielbasis": 982,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     163,
+     173
+    ]
+   },
+   "M": {
+    "stack": 565,
+    "reach": 392,
+    "balhoofd": 164,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 522,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 66.0,
+    "wielbasis": 992,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     181
+    ]
+   },
+   "L": {
+    "stack": 591,
+    "reach": 401,
+    "balhoofd": 194,
+    "hoekBalhoofd": 73.5,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 549,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 63.0,
+    "wielbasis": 1012,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     179,
+     190
+    ]
+   },
+   "XL": {
+    "stack": 615,
+    "reach": 409,
+    "balhoofd": 218,
+    "hoekBalhoofd": 74.0,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 579,
+    "helling": 6,
+    "liggend": 410.0,
+    "bbDrop": 63.0,
+    "wielbasis": 1022,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     188,
+     200
+    ]
+   }
+  }
+ },
+ {
+  "id": "canyon-grizl-2021",
+  "merk": "Canyon",
+  "naam": "Grizl CF",
+  "jaar": 2021,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#6f7f5c",
+  "lak": "satijn",
+  "gewicht": 9.0,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.0505,
+   "perGraad": 0.0003
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 522,
+    "reach": 377,
+    "balhoofd": 121,
+    "hoekBalhoofd": 70.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 432,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 72,
+    "wielbasis": 1007,
+    "stuurpen": 90,
+    "crank": 165,
+    "lengte": [
+     152,
+     163
+    ]
+   },
+   "XS": {
+    "stack": 537,
+    "reach": 382,
+    "balhoofd": 133,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 462,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 72,
+    "wielbasis": 1007,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     161,
+     170
+    ]
+   },
+   "S": {
+    "stack": 556,
+    "reach": 397,
+    "balhoofd": 118,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 492,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 72,
+    "wielbasis": 1036,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     168,
+     177
+    ]
+   },
+   "M": {
+    "stack": 579,
+    "reach": 402,
+    "balhoofd": 138,
+    "hoekBalhoofd": 72.25,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 522,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 70,
+    "wielbasis": 1037,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     185
+    ]
+   },
+   "L": {
+    "stack": 605,
+    "reach": 409,
+    "balhoofd": 164,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 552,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 70,
+    "wielbasis": 1050,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     183,
+     194
+    ]
+   },
+   "XL": {
+    "stack": 626,
+    "reach": 427,
+    "balhoofd": 185,
+    "hoekBalhoofd": 72.75,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 582,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 70,
+    "wielbasis": 1072,
+    "stuurpen": 130,
+    "crank": 175,
+    "lengte": [
+     192,
+     202
+    ]
+   },
+   "XXL": {
+    "stack": 644,
+    "reach": 436,
+    "balhoofd": 204,
+    "hoekBalhoofd": 72.75,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 612,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 70,
+    "wielbasis": 1086,
+    "stuurpen": 130,
+    "crank": 175,
+    "lengte": [
+     200,
+     211
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "specialized-crux-2022",
+  "merk": "Specialized",
+  "naam": "Crux",
+  "jaar": 2022,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#b98f5a",
+  "lak": "glans",
+  "gewicht": 7.6,
+  "groep": "SRAM Force AXS",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.048,
+   "perGraad": 0.0002
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "49": {
+    "stack": 530,
+    "reach": 375,
+    "balhoofd": 100,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 466,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 74.0,
+    "wielbasis": 1008,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     156,
+     167
+    ]
+   },
+   "52": {
+    "stack": 547,
+    "reach": 382,
+    "balhoofd": 115,
+    "hoekBalhoofd": 71.25,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 496,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 74.0,
+    "wielbasis": 1014,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     165,
+     173
+    ]
+   },
+   "54": {
+    "stack": 560,
+    "reach": 388,
+    "balhoofd": 130,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 521,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1023,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     179
+    ]
+   },
+   "56": {
+    "stack": 578,
+    "reach": 397,
+    "balhoofd": 147,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 546,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1033,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     186
+    ]
+   },
+   "58": {
+    "stack": 598,
+    "reach": 405,
+    "balhoofd": 167,
+    "hoekBalhoofd": 72.25,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 576,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1045,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     184,
+     194
+    ]
+   },
+   "61": {
+    "stack": 621,
+    "reach": 415,
+    "balhoofd": 190,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 606,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 72.0,
+    "wielbasis": 1059,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     192,
+     204
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "specialized-diverge-2021",
+  "merk": "Specialized",
+  "naam": "Diverge",
+  "jaar": 2021,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#4e6b72",
+  "lak": "satijn",
+  "gewicht": 8.8,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.0505,
+   "perGraad": 0.0003
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "44": {
+    "stack": 568,
+    "reach": 357,
+    "balhoofd": 99,
+    "hoekBalhoofd": 69.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 363,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1016,
+    "stuurpen": 70,
+    "crank": 172.5,
+    "lengte": [
+     152,
+     162
+    ]
+   },
+   "49": {
+    "stack": 571,
+    "reach": 365,
+    "balhoofd": 99,
+    "hoekBalhoofd": 70.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 390,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1019,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     160,
+     167
+    ]
+   },
+   "52": {
+    "stack": 577,
+    "reach": 374,
+    "balhoofd": 104,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 73.75,
+    "zitbuis": 430,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1026,
+    "stuurpen": 80,
+    "crank": 172.5,
+    "lengte": [
+     165,
+     173
+    ]
+   },
+   "54": {
+    "stack": 592,
+    "reach": 383,
+    "balhoofd": 116,
+    "hoekBalhoofd": 71.25,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 470,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1032,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     180
+    ]
+   },
+   "56": {
+    "stack": 610,
+    "reach": 392,
+    "balhoofd": 133,
+    "hoekBalhoofd": 71.75,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1042,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     178,
+     188
+    ]
+   },
+   "58": {
+    "stack": 634,
+    "reach": 401,
+    "balhoofd": 159,
+    "hoekBalhoofd": 71.75,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 530,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1059,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     186,
+     196
+    ]
+   },
+   "61": {
+    "stack": 659,
+    "reach": 410,
+    "balhoofd": 185,
+    "hoekBalhoofd": 71.75,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 560,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1076,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     194,
+     205
+    ]
+   },
+   "64": {
+    "stack": 684,
+    "reach": 419,
+    "balhoofd": 209,
+    "hoekBalhoofd": 72.25,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 590,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1088,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     203,
+     215
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "trek-checkpoint-2022",
+  "merk": "Trek",
+  "naam": "Checkpoint SL",
+  "jaar": 2022,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#8c3b34",
+  "lak": "satijn",
+  "gewicht": 9.3,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.0508,
+   "perGraad": 0.0003
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "49": {
+    "stack": 538,
+    "reach": 393,
+    "balhoofd": 145,
+    "hoekBalhoofd": 71.2,
+    "hoekZitbuis": 74.1,
+    "zitbuis": 478,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 78.0,
+    "wielbasis": 1025,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     161,
+     171
+    ]
+   },
+   "52": {
+    "stack": 553,
+    "reach": 399,
+    "balhoofd": 160,
+    "hoekBalhoofd": 71.6,
+    "hoekZitbuis": 73.7,
+    "zitbuis": 493,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 78.0,
+    "wielbasis": 1033,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     169,
+     176
+    ]
+   },
+   "54": {
+    "stack": 571,
+    "reach": 403,
+    "balhoofd": 167,
+    "hoekBalhoofd": 71.8,
+    "hoekZitbuis": 73.2,
+    "zitbuis": 511,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 76.0,
+    "wielbasis": 1041,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     174,
+     182
+    ]
+   },
+   "56": {
+    "stack": 592,
+    "reach": 407,
+    "balhoofd": 187,
+    "hoekBalhoofd": 72.2,
+    "hoekZitbuis": 72.8,
+    "zitbuis": 532,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 76.0,
+    "wielbasis": 1048,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     180,
+     188
+    ]
+   },
+   "58": {
+    "stack": 609,
+    "reach": 411,
+    "balhoofd": 203,
+    "hoekBalhoofd": 72.3,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 549,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 74.0,
+    "wielbasis": 1058,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     186,
+     195
+    ]
+   },
+   "61": {
+    "stack": 639,
+    "reach": 417,
+    "balhoofd": 232,
+    "hoekBalhoofd": 72.6,
+    "hoekZitbuis": 72.6,
+    "zitbuis": 579,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 74.0,
+    "wielbasis": 1070,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     193,
+     205
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "cervelo-aspero-2021",
+  "merk": "Cervélo",
+  "naam": "Áspero",
+  "jaar": 2021,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#d9c9a5",
+  "lak": "glans",
+  "gewicht": 8.4,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.047,
+   "perGraad": 0.0001
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "48": {
+    "stack": 505,
+    "reach": 370,
+    "balhoofd": 83,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 445,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 78.5,
+    "wielbasis": 990,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     149,
+     161
+    ]
+   },
+   "51": {
+    "stack": 530,
+    "reach": 379,
+    "balhoofd": 107,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 470,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 78.5,
+    "wielbasis": 1000,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     159,
+     169
+    ]
+   },
+   "54": {
+    "stack": 555,
+    "reach": 388,
+    "balhoofd": 133,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 495,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 76.0,
+    "wielbasis": 1010,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     167,
+     177
+    ]
+   },
+   "56": {
+    "stack": 580,
+    "reach": 397,
+    "balhoofd": 159,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 520,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 76.0,
+    "wielbasis": 1027,
+    "stuurpen": 100,
+    "crank": 172.5,
+    "lengte": [
+     175,
+     184
+    ]
+   },
+   "58": {
+    "stack": 605,
+    "reach": 406,
+    "balhoofd": 188,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 545,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 73.5,
+    "wielbasis": 1046,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     182,
+     192
+    ]
+   },
+   "61": {
+    "stack": 630,
+    "reach": 415,
+    "balhoofd": 214,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 570,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 73.5,
+    "wielbasis": 1063,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     190,
+     202
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40,
+  "trefwoorden": [
+   "aspero"
+  ]
+ },
+ {
+  "id": "giant-revolt-2022",
+  "merk": "Giant",
+  "naam": "Revolt Advanced",
+  "jaar": 2022,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#2f4f7a",
+  "lak": "satijn",
+  "gewicht": 8.9,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.0505,
+   "perGraad": 0.0003
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 556,
+    "reach": 381,
+    "balhoofd": 125,
+    "hoekBalhoofd": 70.0,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 430,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1024,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     158,
+     169
+    ]
+   },
+   "S": {
+    "stack": 570,
+    "reach": 381,
+    "balhoofd": 135,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 450,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1020,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     167,
+     173
+    ]
+   },
+   "M": {
+    "stack": 586,
+    "reach": 387,
+    "balhoofd": 150,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 470,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1026,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     179
+    ]
+   },
+   "ML": {
+    "stack": 602,
+    "reach": 391,
+    "balhoofd": 165,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 490,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1031,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     177,
+     184
+    ]
+   },
+   "L": {
+    "stack": 616,
+    "reach": 397,
+    "balhoofd": 180,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 510,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1041,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     182,
+     189
+    ]
+   },
+   "XL": {
+    "stack": 630,
+    "reach": 407,
+    "balhoofd": 195,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 530,
+    "helling": 6,
+    "liggend": 425.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1056,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     187,
+     198
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "bmc-kaius-2023",
+  "merk": "BMC",
+  "naam": "Kaius 01",
+  "jaar": 2023,
+  "type": "Gravelrace",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#dadbd6",
+  "lak": "glans",
+  "gewicht": 7.9,
+  "groep": "SRAM Force AXS",
+  "wielen": "newmen-advanced-g34",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.0445,
+   "perGraad": -0.0001
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "47": {
+    "stack": 510,
+    "reach": 390,
+    "balhoofd": 85,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 428,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1003,
+    "stuurpen": 100,
+    "crank": 165,
+    "lengte": [
+     151,
+     162
+    ]
+   },
+   "51": {
+    "stack": 530,
+    "reach": 397,
+    "balhoofd": 106,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 452,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1017,
+    "stuurpen": 100,
+    "crank": 170,
+    "lengte": [
+     160,
+     168
+    ]
+   },
+   "54": {
+    "stack": 550,
+    "reach": 401,
+    "balhoofd": 123,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 468,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1015,
+    "stuurpen": 110,
+    "crank": 170,
+    "lengte": [
+     166,
+     174
+    ]
+   },
+   "56": {
+    "stack": 570,
+    "reach": 405,
+    "balhoofd": 144,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 493,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1026,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     172,
+     181
+    ]
+   },
+   "58": {
+    "stack": 595,
+    "reach": 410,
+    "balhoofd": 170,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 513,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1039,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     179,
+     188
+    ]
+   },
+   "61": {
+    "stack": 620,
+    "reach": 414,
+    "balhoofd": 196,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 533,
+    "helling": 6,
+    "liggend": 420.0,
+    "bbDrop": 80.0,
+    "wielbasis": 1051,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     186,
+     197
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "ridley-kanzo-adventure-2022",
+  "merk": "Ridley",
+  "naam": "Kanzo Adventure",
+  "jaar": 2022,
+  "type": "Gravel",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#5b5148",
+  "lak": "satijn",
+  "gewicht": 9.8,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.0515,
+   "perGraad": 0.0003
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 546,
+    "reach": 379,
+    "balhoofd": 115,
+    "hoekBalhoofd": 70.8,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 470,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1024,
+    "stuurpen": 90,
+    "crank": 170,
+    "lengte": [
+     160,
+     171
+    ]
+   },
+   "S": {
+    "stack": 569,
+    "reach": 387,
+    "balhoofd": 140,
+    "hoekBalhoofd": 70.8,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 495,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1041,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     169,
+     179
+    ]
+   },
+   "M": {
+    "stack": 591,
+    "reach": 401,
+    "balhoofd": 165,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 520,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1065,
+    "stuurpen": 110,
+    "crank": 172.5,
+    "lengte": [
+     177,
+     187
+    ]
+   },
+   "L": {
+    "stack": 617,
+    "reach": 415,
+    "balhoofd": 192,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 545,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1088,
+    "stuurpen": 120,
+    "crank": 175,
+    "lengte": [
+     185,
+     196
+    ]
+   },
+   "XL": {
+    "stack": 639,
+    "reach": 426,
+    "balhoofd": 215,
+    "hoekBalhoofd": 70.5,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 570,
+    "helling": 6,
+    "liggend": 435.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1107,
+    "stuurpen": 130,
+    "crank": 175,
+    "lengte": [
+     194,
+     206
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "3t-exploro-race-2021",
+  "merk": "3T",
+  "naam": "Exploro RaceMax",
+  "jaar": 2021,
+  "type": "Gravelrace",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#1f2225",
+  "lak": "prisma",
+  "gewicht": 8.4,
+  "groep": "Shimano GRX",
+  "wielen": "gravel-25",
+  "band": "gravel-45",
+  "wangkleur": "#a9714f",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.044,
+   "perGraad": -0.0001
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XXS": {
+    "stack": 520,
+    "reach": 355,
+    "balhoofd": 125,
+    "hoekBalhoofd": 69.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 436,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 79.0,
+    "wielbasis": 998,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     149,
+     161
+    ]
+   },
+   "51": {
+    "stack": 542,
+    "reach": 366,
+    "balhoofd": 147,
+    "hoekBalhoofd": 69.5,
+    "hoekZitbuis": 74.0,
+    "zitbuis": 463,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 79.0,
+    "wielbasis": 1008,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     159,
+     169
+    ]
+   },
+   "54": {
+    "stack": 564,
+    "reach": 377,
+    "balhoofd": 161,
+    "hoekBalhoofd": 71.0,
+    "hoekZitbuis": 73.5,
+    "zitbuis": 490,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 77.0,
+    "wielbasis": 1008,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     167,
+     176
+    ]
+   },
+   "56": {
+    "stack": 584,
+    "reach": 385,
+    "balhoofd": 180,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 73.0,
+    "zitbuis": 518,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 77.0,
+    "wielbasis": 1014,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     174,
+     183
+    ]
+   },
+   "58": {
+    "stack": 604,
+    "reach": 393,
+    "balhoofd": 201,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 545,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1024,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     181,
+     191
+    ]
+   },
+   "61": {
+    "stack": 632,
+    "reach": 404,
+    "balhoofd": 232,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 72.5,
+    "zitbuis": 572,
+    "helling": 6,
+    "liggend": 415.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1044,
+    "stuurpen": 110,
+    "crank": 175,
+    "lengte": [
+     189,
+     202
+    ]
+   }
+  },
+  "wielstraal": 0.351,
+  "bandbreedte": 40
+ },
+ {
+  "id": "giant-trinity-2023",
+  "merk": "Giant",
+  "naam": "Trinity Advanced Pro",
+  "jaar": 2023,
+  "type": "Tijdrit en triatlon",
+  "soort": "Tijdrit",
+  "model": "tijdrit",
+  "kleur": "#3f6fd0",
+  "lak": "glans",
+  "gewicht": 9.2,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "tijdrit-80-dicht",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0275,
+   "perGraad": -0.0007
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen tijdritframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "S": {
+    "stack": 510,
+    "reach": 410,
+    "balhoofd": 110,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 77.0,
+    "zitbuis": 490,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 65.0,
+    "wielbasis": 988,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     162,
+     174
+    ]
+   },
+   "M": {
+    "stack": 539,
+    "reach": 417,
+    "balhoofd": 140,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 77.0,
+    "zitbuis": 515,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 65.0,
+    "wielbasis": 1003,
+    "stuurpen": 70,
+    "crank": 170,
+    "lengte": [
+     172,
+     183
+    ]
+   },
+   "L": {
+    "stack": 568,
+    "reach": 423,
+    "balhoofd": 170,
+    "hoekBalhoofd": 73.0,
+    "hoekZitbuis": 77.0,
+    "zitbuis": 545,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 65.0,
+    "wielbasis": 1018,
+    "stuurpen": 70,
+    "crank": 172.5,
+    "lengte": [
+     181,
+     193
+    ]
+   }
+  }
+ },
+ {
+  "id": "ridley-dean-fast-2023",
+  "merk": "Ridley",
+  "naam": "Dean Fast",
+  "jaar": 2023,
+  "type": "Tijdrit en triatlon",
+  "soort": "Tijdrit",
+  "model": "tijdrit",
+  "kleur": "#c7362e",
+  "lak": "glans",
+  "gewicht": 9.1,
+  "groep": "Shimano Dura-Ace Di2",
+  "wielen": "tijdrit-80-dicht",
+  "band": "conti-gp5000-s-tr-30",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 400,
+  "cda": {
+   "frameset": 0.0272,
+   "perGraad": -0.0007
+  },
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen tijdritframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "S": {
+    "stack": 495,
+    "reach": 373,
+    "balhoofd": 90,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 75.0,
+    "wielbasis": 964,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     155,
+     165
+    ]
+   },
+   "M": {
+    "stack": 499,
+    "reach": 394,
+    "balhoofd": 90,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 500,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 75.0,
+    "wielbasis": 977,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     163,
+     171
+    ]
+   },
+   "L": {
+    "stack": 518,
+    "reach": 411,
+    "balhoofd": 110,
+    "hoekBalhoofd": 72.0,
+    "hoekZitbuis": 74.5,
+    "zitbuis": 540,
+    "helling": 6,
+    "liggend": 405.0,
+    "bbDrop": 75.0,
+    "wielbasis": 1001,
+    "stuurpen": 70,
+    "crank": 165,
+    "lengte": [
+     169,
+     182
+    ]
+   }
+  }
+ },
+ {
+  "id": "cube-nuroad-c62-pro-fe-2027",
+  "merk": "CUBE",
+  "naam": "Nuroad C:62 Pro FE",
+  "jaar": 2027,
+  "type": "Gravel, volledig uitgerust",
+  "soort": "Gravel",
+  "model": "gravel",
+  "kleur": "#4f5a47",
+  "lak": "satijn",
+  "gewicht": 10.2,
+  "groep": "Shimano GRX RX820, 2x12 (48/31, 11-36)",
+  "wielen": "newmen-advanced-g34",
+  "band": "g-one-overland-45",
+  "wangkleur": "#17181a",
+  "stuurbreedte": 440,
+  "cda": {
+   "frameset": 0.0585,
+   "perGraad": 0.0008
+  },
+  "bron": "Geometrie: tabel van de fabrikant (maat XS tot XL). Uitvoering volgens CUBE en Rabe Bike: kleur cedar n stone, 10,2 kg, Newmen Advanced G.34, banden 45-622, vaste spatborden, ACID-drager, verlichting en standaard. Luchtweerstand: schatting; spatborden, drager, lampen en standaard zijn samen op 0,0085 m² gezet, zonder openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "maten": {
+   "XS": {
+    "stack": 520,
+    "reach": 388,
+    "balhoofd": 102,
+    "hoekBalhoofd": 69,
+    "hoekZitbuis": 75.5,
+    "zitbuis": 430,
+    "helling": 11.8,
+    "liggend": 440,
+    "bbDrop": 70,
+    "wielbasis": 1043,
+    "stuurpen": 80,
+    "crank": 165,
+    "lengte": [
+     157,
+     166
+    ]
+   },
+   "S": {
+    "stack": 544,
+    "reach": 388,
+    "balhoofd": 124,
+    "hoekBalhoofd": 70,
+    "hoekZitbuis": 74.7,
+    "zitbuis": 460,
+    "helling": 11.1,
+    "liggend": 440,
+    "bbDrop": 70,
+    "wielbasis": 1044,
+    "stuurpen": 80,
+    "crank": 170,
+    "lengte": [
+     164,
+     173
+    ]
+   },
+   "M": {
+    "stack": 579,
+    "reach": 393,
+    "balhoofd": 155,
+    "hoekBalhoofd": 71.5,
+    "hoekZitbuis": 73.9,
+    "zitbuis": 490,
+    "helling": 11.6,
+    "liggend": 440,
+    "bbDrop": 70,
+    "wielbasis": 1046,
+    "stuurpen": 90,
+    "crank": 172.5,
+    "lengte": [
+     171,
+     180
+    ]
+   },
+   "L": {
+    "stack": 599,
+    "reach": 392,
+    "balhoofd": 174,
+    "hoekBalhoofd": 72,
+    "hoekZitbuis": 73,
+    "zitbuis": 510,
+    "helling": 11.6,
+    "liggend": 442,
+    "bbDrop": 70,
+    "wielbasis": 1048,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     178,
+     187
+    ]
+   },
+   "XL": {
+    "stack": 623,
+    "reach": 402,
+    "balhoofd": 197,
+    "hoekBalhoofd": 72.5,
+    "hoekZitbuis": 73,
+    "zitbuis": 540,
+    "helling": 10.8,
+    "liggend": 442,
+    "bbDrop": 70,
+    "wielbasis": 1060,
+    "stuurpen": 100,
+    "crank": 175,
+    "lengte": [
+     185,
+     198
+    ]
+   }
+  },
+  "wielstraal": 0.356,
+  "bandbreedte": 45,
+  "accessoires": [
+   "spatborden",
+   "drager",
+   "verlichting",
+   "standaard"
+  ],
+  "trefwoorden": [
+   "fully equipped",
+   "spatborden",
+   "bagagedrager",
+   "woon-werk"
+  ]
+ }
+]

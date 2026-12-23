@@ -1,0 +1,4 @@
+#!/bin/bash
+# cam.sh uit w h "{S}" modus "px,py,pz" "tx,ty,tz" [fov-factor] [extra js]
+export TO=40000
+bash scen.sh $1 $2 $3 "Object.assign(w.S,$4);await w.opbouw();if('$5'!='fiets'){w.zetModus('$5')}w.stage.reis=null;w.stage.o.minDistance=.1;w.stage.cam.near=.02;w.stage.cam.position.set($6);w.stage.o.target.set($7);w.stage.o.update();document.getElementById('laden')?.remove();for(const i of ['links','rechts','vermogen','kop','beeld','legenda'])document.getElementById(i)?.style.setProperty('display','none');w.stage.marge={l:0,r:0,o:0,b:0};const tn=document.getElementById('toneel');tn.style.cssText='position:fixed;inset:0;z-index:99';document.getElementById('doek').style.cssText='position:absolute;inset:0;width:100%;height:100%';w.stage.bw=0;$9;w.stap(.016);return 1" > /tmp/cam.log 2>&1; grep -E "^\[(c|err|404)\]" /tmp/cam.log | sort | uniq -c | cut -c1-900 | head -8
