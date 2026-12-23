@@ -3,7 +3,7 @@ from playwright.async_api import async_playwright
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
-        pg=await b.new_page(viewport={'width':1300,'height':950}); fout=[]
+        pg=await b.new_page(viewport={'width':1300,'height':950},locale='nl-NL'); fout=[]
         pg.on('console',lambda m:fout.append(m.text[:300]) if m.type=='error' and 'ERR_FAILED' not in m.text and 'ERR_TUNNEL' not in m.text else None);pg.on('pageerror',lambda e:fout.append('ERR '+str(e)[:500]))
         await pg.route('**/fonts.g*/**',lambda r:r.abort())
         await pg.goto('http://127.0.0.1:8123/app/index.html?raster=test')

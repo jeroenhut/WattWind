@@ -272,6 +272,7 @@ Modeljaar|Model year
 Gewicht (kg)|Weight (kg)
 Soort|Type
 3D-vorm van het frame|3D frame shape
+De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's|The 3D shape was made for this bike: dimensions from the geometry table, tube shapes and colour based on product photos; an approximation, without logos
 Luchtweerstand frame|Frame drag
 Kleur|Colour
 Lak|Paint

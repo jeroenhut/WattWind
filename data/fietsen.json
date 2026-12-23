@@ -6,19 +6,19 @@
   "jaar": 2025,
   "type": "Endurance",
   "model": "attain",
-  "kleur": "#86d3d2",
+  "kleur": "#86cfd0",
   "lak": "satijn",
   "gewicht": 8.0,
   "groep": "Shimano 105 Di2 (50/34, 11-34)",
   "wielen": "newmen-evolution-sl-r35",
   "band": "conti-grand-prix-30",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#17181a",
   "stuurbreedte": 420,
   "cda": {
    "frameset": 0.048,
    "perGraad": 0.0002
   },
-  "bron": "Gewicht en onderdelen: productpagina 12GO Biking. Geometrie: cube.eu / Bike Insights. Luchtweerstand: schatting, CUBE publiceert hiervoor geen meetwaarde.",
+  "bron": "Gewicht en onderdelen: productpagina 12GO Biking. Geometrie: cube.eu / Bike Insights. Luchtweerstand: schatting, CUBE publiceert hiervoor geen meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 525,
@@ -147,7 +147,8 @@
     ]
    }
   },
-  "soort": "Endurance"
+  "soort": "Endurance",
+  "vorm": "cube-attain-c62-slx-2025"
  },
  {
   "id": "cube-agree-c62-pro-2027",
@@ -156,7 +157,7 @@
   "jaar": 2027,
   "type": "Allround / aero",
   "model": "agree",
-  "kleur": "#3fb2f2",
+  "kleur": "#2f8fd6",
   "lak": "prisma",
   "gewicht": 7.6,
   "groep": "Shimano Ultegra Di2 (50/34, 11-34)",
@@ -168,7 +169,7 @@
    "frameset": 0.0372,
    "perGraad": -0.00025
   },
-  "bron": "Gewicht en onderdelen: productpagina 12GO Biking. Geometrie: cube.eu / Bike Insights. Luchtweerstand: schatting, afgeleid van de 10,4 watt winst die CUBE claimt ten opzichte van de vorige Agree.",
+  "bron": "Gewicht en onderdelen: productpagina 12GO Biking. Geometrie: cube.eu / Bike Insights. Luchtweerstand: schatting, afgeleid van de 10,4 watt winst die CUBE claimt ten opzichte van de vorige Agree. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 513,
@@ -297,7 +298,8 @@
     ]
    }
   },
-  "soort": "Allround"
+  "soort": "Allround",
+  "vorm": "cube-agree-c62-pro-2027"
  },
  {
   "id": "canyon-aeroad-cfr-2025",
@@ -307,7 +309,7 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#c9ced1",
+  "kleur": "#d5d8d9",
   "lak": "satijn",
   "gewicht": 7.1,
   "groep": "Shimano Dura-Ace Di2 of SRAM Red AXS",
@@ -319,7 +321,7 @@
    "frameset": 0.0325,
    "perGraad": -0.0004
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 204 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 204 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "2XS": {
     "stack": 498,
@@ -447,7 +449,8 @@
      205
     ]
    }
-  }
+  },
+  "vorm": "canyon-aeroad-cfr-2025"
  },
  {
   "id": "cervelo-s5-2026",
@@ -457,19 +460,19 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#e0b83a",
+  "kleur": "#191a1c",
   "lak": "glans",
   "gewicht": 7.5,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "reserve-57-64",
   "band": "conti-gp5000-s-tr-30",
-  "wangkleur": "#17181a",
+  "wangkleur": "#a5824a",
   "stuurbreedte": 400,
   "cda": {
    "frameset": 0.0325,
    "perGraad": -0.00045
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 204 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 204 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "48": {
     "stack": 496,
@@ -579,7 +582,9 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "cervelo-s5-2026",
+  "kleurVork": "#d9d81f"
  },
  {
   "id": "scott-foil-rc-2024",
@@ -589,8 +594,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#7a2f3f",
-  "lak": "prisma",
+  "kleur": "#8f9397",
+  "lak": "satijn",
   "gewicht": 7.0,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "dt-arc-1100-62",
@@ -601,7 +606,7 @@
    "frameset": 0.0317,
    "perGraad": -0.00042
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 203 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 203 watt bij 45 km/h in de windtunnel van TOUR (2026). De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 505,
@@ -729,7 +734,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "scott-foil-rc-2024"
  },
  {
   "id": "cube-litening-aero-c68x-2026",
@@ -739,8 +745,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#2fa37c",
-  "lak": "prisma",
+  "kleur": "#eceeee",
+  "lak": "glans",
   "gewicht": 7.3,
   "groep": "Shimano Dura-Ace Di2 of SRAM Red AXS",
   "wielen": "newmen-streem-sprint",
@@ -751,7 +757,7 @@
    "frameset": 0.034,
    "perGraad": -0.0004
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "50": {
     "stack": 514,
@@ -879,7 +885,9 @@
      202
     ]
    }
-  }
+  },
+  "vorm": "cube-litening-aero-c68x-2026",
+  "kleurVork": "#e2572b"
  },
  {
   "id": "giant-propel-advanced-2026",
@@ -889,8 +897,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#3a63c8",
-  "lak": "glans",
+  "kleur": "#1c3556",
+  "lak": "prisma",
   "gewicht": 7.4,
   "groep": "Shimano Ultegra Di2",
   "wielen": "newmen-advanced-a50",
@@ -901,7 +909,7 @@
    "frameset": 0.0345,
    "perGraad": -0.00038
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 517,
@@ -1011,7 +1019,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "giant-propel-advanced-2026"
  },
  {
   "id": "trek-madone-slr-gen8-2025",
@@ -1021,19 +1030,19 @@
   "type": "Allround / aero",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#d9542b",
-  "lak": "glans",
+  "kleur": "#5d1220",
+  "lak": "prisma",
   "gewicht": 7.0,
   "groep": "SRAM Red AXS of Shimano Dura-Ace Di2",
   "wielen": "newmen-advanced-a50",
   "band": "conti-gp5000-s-tr-30",
-  "wangkleur": "#17181a",
+  "wangkleur": "#a98a5c",
   "stuurbreedte": 400,
   "cda": {
    "frameset": 0.0358,
    "perGraad": -0.0003
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 507,
@@ -1143,7 +1152,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "trek-madone-slr-gen8-2025"
  },
  {
   "id": "pinarello-dogma-f-2026",
@@ -1153,8 +1163,8 @@
   "type": "Allround / aero",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#5b3fa0",
-  "lak": "prisma",
+  "kleur": "#b4c5c9",
+  "lak": "glans",
   "gewicht": 6.9,
   "groep": "Shimano Dura-Ace Di2 of Campagnolo Super Record",
   "wielen": "newmen-advanced-a50",
@@ -1165,7 +1175,7 @@
    "frameset": 0.0355,
    "perGraad": -0.00028
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 208 watt bij 45 km/h in de windtunnel van TOUR (model 2025). De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 208 watt bij 45 km/h in de windtunnel van TOUR (model 2025). De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "46,5": {
     "stack": 517,
@@ -1347,7 +1357,8 @@
      208
     ]
    }
-  }
+  },
+  "vorm": "pinarello-dogma-f-2026"
  },
  {
   "id": "van-rysel-rcr-pro-2024",
@@ -1357,8 +1368,8 @@
   "type": "Allround / aero",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#e4e6e6",
-  "lak": "satijn",
+  "kleur": "#16332f",
+  "lak": "prisma",
   "gewicht": 7.2,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "newmen-advanced-a50",
@@ -1369,7 +1380,7 @@
    "frameset": 0.0352,
    "perGraad": -0.0003
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 509,
@@ -1479,7 +1490,8 @@
      198
     ]
    }
-  }
+  },
+  "vorm": "van-rysel-rcr-pro-2024"
  },
  {
   "id": "specialized-tarmac-sl8-2024",
@@ -1489,7 +1501,7 @@
   "type": "Licht race",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#1f6f7a",
+  "kleur": "#a81d2a",
   "lak": "prisma",
   "gewicht": 6.8,
   "groep": "Shimano Dura-Ace Di2 of SRAM Red AXS",
@@ -1501,7 +1513,7 @@
    "frameset": 0.0368,
    "perGraad": -0.00022
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "44": {
     "stack": 501,
@@ -1629,7 +1641,8 @@
      198
     ]
    }
-  }
+  },
+  "vorm": "specialized-tarmac-sl8-2024"
  },
  {
   "id": "cannondale-supersix-evo-2026",
@@ -1639,7 +1652,7 @@
   "type": "Licht race",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#4f7f3a",
+  "kleur": "#e3e3df",
   "lak": "glans",
   "gewicht": 7.0,
   "groep": "Shimano Ultegra Di2",
@@ -1651,7 +1664,7 @@
    "frameset": 0.0375,
    "perGraad": -0.00022
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "44": {
     "stack": 495,
@@ -1797,7 +1810,9 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "cannondale-supersix-evo-2026",
+  "kleurVork": "#b01e63"
  },
  {
   "id": "canyon-ultimate-cf-slx-2025",
@@ -1807,8 +1822,8 @@
   "type": "Licht race",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#8f1f2b",
-  "lak": "satijn",
+  "kleur": "#1d3f47",
+  "lak": "prisma",
   "gewicht": 7.0,
   "groep": "Shimano Ultegra Di2",
   "wielen": "newmen-evolution-sl-r35",
@@ -1819,7 +1834,7 @@
    "frameset": 0.041,
    "perGraad": -0.00012
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "2XS": {
     "stack": 498,
@@ -1947,7 +1962,8 @@
      205
     ]
    }
-  }
+  },
+  "vorm": "canyon-ultimate-cf-slx-2025"
  },
  {
   "id": "canyon-endurace-cf-2025",
@@ -1957,7 +1973,7 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#8296a6",
+  "kleur": "#9ea1a4",
   "lak": "satijn",
   "gewicht": 8.2,
   "groep": "Shimano 105 Di2",
@@ -1969,7 +1985,7 @@
    "frameset": 0.0465,
    "perGraad": 0.0001
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 548,
@@ -2079,7 +2095,8 @@
      206
     ]
    }
-  }
+  },
+  "vorm": "canyon-endurace-cf-2025"
  },
  {
   "id": "cube-nuroad-c62-2026",
@@ -2101,7 +2118,7 @@
    "frameset": 0.05,
    "perGraad": 0.0003
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 520,
@@ -2195,7 +2212,8 @@
    }
   },
   "wielstraal": 0.356,
-  "bandbreedte": 45
+  "bandbreedte": 45,
+  "vorm": "cube-nuroad-c62-2026"
  },
  {
   "id": "canyon-speedmax-cf-slx-2026",
@@ -2205,8 +2223,8 @@
   "type": "Tijdrit / triatlon",
   "soort": "Tijdrit",
   "model": "tijdrit",
-  "kleur": "#c23b2e",
-  "lak": "glans",
+  "kleur": "#b3becc",
+  "lak": "satijn",
   "gewicht": 8.9,
   "groep": "Shimano Ultegra Di2",
   "wielen": "tijdrit-80-dicht",
@@ -2217,7 +2235,7 @@
    "frameset": 0.0275,
    "perGraad": -0.0007
   },
-  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen tijdritframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: Bike Insights, uit de tabel van de fabrikant. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "S": {
     "stack": 470,
@@ -2291,7 +2309,8 @@
      206
     ]
    }
-  }
+  },
+  "vorm": "canyon-speedmax-cf-slx-2026"
  },
  {
   "id": "klassiek-staal",
@@ -2442,7 +2461,8 @@
     ]
    }
   },
-  "rem": "velg"
+  "rem": "velg",
+  "vorm": "klassiek-staal"
  },
  {
   "id": "merida-reacto-2021",
@@ -2452,8 +2472,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#1f2a44",
-  "lak": "glans",
+  "kleur": "#1b1c1f",
+  "lak": "satijn",
   "gewicht": 7.6,
   "groep": "Shimano Ultegra Di2",
   "wielen": "newmen-advanced-a50",
@@ -2464,7 +2484,7 @@
    "frameset": 0.035,
    "perGraad": -0.00036
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 208 watt bij 45 km/h in de windtunnel van TOUR (model voor de Reacto One). De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: afgeleid van 208 watt bij 45 km/h in de windtunnel van TOUR (model voor de Reacto One). De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 516,
@@ -2574,7 +2594,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "merida-reacto-2021"
  },
  {
   "id": "ridley-noah-2022",
@@ -2584,7 +2605,7 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#b7322c",
+  "kleur": "#8f9397",
   "lak": "glans",
   "gewicht": 7.6,
   "groep": "Shimano Ultegra Di2",
@@ -2596,7 +2617,7 @@
    "frameset": 0.0345,
    "perGraad": -0.00036
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 493,
@@ -2706,7 +2727,8 @@
      201
     ]
    }
-  }
+  },
+  "vorm": "ridley-noah-2022"
  },
  {
   "id": "orbea-orca-aero-2022",
@@ -2716,7 +2738,7 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#3b3f45",
+  "kleur": "#17465a",
   "lak": "prisma",
   "gewicht": 7.5,
   "groep": "Shimano Ultegra Di2",
@@ -2728,7 +2750,7 @@
    "frameset": 0.0348,
    "perGraad": -0.00034
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 496,
@@ -2856,7 +2878,8 @@
      202
     ]
    }
-  }
+  },
+  "vorm": "orbea-orca-aero-2022"
  },
  {
   "id": "bmc-timemachine-road-2022",
@@ -2866,8 +2889,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#e8e8e4",
-  "lak": "satijn",
+  "kleur": "#c03a20",
+  "lak": "glans",
   "gewicht": 7.9,
   "groep": "Shimano Ultegra Di2",
   "wielen": "dt-arc-1100-50",
@@ -2878,7 +2901,7 @@
    "frameset": 0.0352,
    "perGraad": -0.00034
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 496,
@@ -2988,7 +3011,8 @@
      203
     ]
    }
-  }
+  },
+  "vorm": "bmc-timemachine-road-2022"
  },
  {
   "id": "factor-ostro-vam-2022",
@@ -2998,8 +3022,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#8fa7a0",
-  "lak": "satijn",
+  "kleur": "#2a2a33",
+  "lak": "prisma",
   "gewicht": 7.0,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "newmen-advanced-a50",
@@ -3010,7 +3034,7 @@
    "frameset": 0.0342,
    "perGraad": -0.00034
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "49": {
     "stack": 503,
@@ -3120,7 +3144,8 @@
      202
     ]
    }
-  }
+  },
+  "vorm": "factor-ostro-vam-2022"
  },
  {
   "id": "wilier-filante-slr-2021",
@@ -3130,8 +3155,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#7a1f2b",
-  "lak": "glans",
+  "kleur": "#2c69a8",
+  "lak": "prisma",
   "gewicht": 7.1,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "newmen-advanced-a50",
@@ -3142,7 +3167,7 @@
    "frameset": 0.035,
    "perGraad": -0.00032
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 505,
@@ -3252,7 +3277,8 @@
      193
     ]
    }
-  }
+  },
+  "vorm": "wilier-filante-slr-2021"
  },
  {
   "id": "trek-madone-slr-gen7-2023",
@@ -3262,8 +3288,8 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#28333f",
-  "lak": "prisma",
+  "kleur": "#a81823",
+  "lak": "glans",
   "gewicht": 7.4,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "newmen-advanced-a50",
@@ -3274,7 +3300,7 @@
    "frameset": 0.0336,
    "perGraad": -0.00038
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 507,
@@ -3420,7 +3446,9 @@
      204
     ]
    }
-  }
+  },
+  "vorm": "trek-madone-slr-gen7-2023",
+  "kleurVork": "#17181a"
  },
  {
   "id": "3t-strada-2023",
@@ -3430,7 +3458,7 @@
   "type": "Aero",
   "soort": "Aero",
   "model": "aerorace",
-  "kleur": "#d8b24a",
+  "kleur": "#d9651f",
   "lak": "glans",
   "gewicht": 7.8,
   "groep": "SRAM Force AXS",
@@ -3442,7 +3470,7 @@
    "frameset": 0.0355,
    "perGraad": -0.0003
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 501,
@@ -3534,7 +3562,8 @@
      195
     ]
    }
-  }
+  },
+  "vorm": "3t-strada-2023"
  },
  {
   "id": "specialized-allez-sprint-2022",
@@ -3544,7 +3573,7 @@
   "type": "Aero, aluminium",
   "soort": "Aero",
   "model": "agree",
-  "kleur": "#c8452f",
+  "kleur": "#93cfbf",
   "lak": "glans",
   "gewicht": 8.2,
   "groep": "SRAM Rival AXS",
@@ -3556,7 +3585,7 @@
    "frameset": 0.0385,
    "perGraad": -0.00022
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "49": {
     "stack": 508,
@@ -3666,7 +3695,8 @@
      201
     ]
    }
-  }
+  },
+  "vorm": "specialized-allez-sprint-2022"
  },
  {
   "id": "enve-melee-2023",
@@ -3676,7 +3706,7 @@
   "type": "Allround",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#4d5a57",
+  "kleur": "#6a6a68",
   "lak": "satijn",
   "gewicht": 7.1,
   "groep": "Shimano Dura-Ace Di2",
@@ -3688,7 +3718,7 @@
    "frameset": 0.037,
    "perGraad": -0.00026
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 507,
@@ -3816,7 +3846,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "enve-melee-2023"
  },
  {
   "id": "colnago-v4rs-2023",
@@ -3826,7 +3857,7 @@
   "type": "Allround",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#2456a8",
+  "kleur": "#1a1b20",
   "lak": "glans",
   "gewicht": 7.2,
   "groep": "Shimano Dura-Ace Di2",
@@ -3838,7 +3869,7 @@
    "frameset": 0.0372,
    "perGraad": -0.00026
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "420": {
     "stack": 510,
@@ -3966,7 +3997,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "colnago-v4rs-2023"
  },
  {
   "id": "cervelo-soloist-2023",
@@ -3976,7 +4008,7 @@
   "type": "Allround",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#b9c4c0",
+  "kleur": "#cbbd8c",
   "lak": "satijn",
   "gewicht": 7.9,
   "groep": "Shimano Ultegra Di2",
@@ -3988,7 +4020,7 @@
    "frameset": 0.0378,
    "perGraad": -0.00026
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "48": {
     "stack": 491,
@@ -4098,7 +4130,8 @@
      203
     ]
    }
-  }
+  },
+  "vorm": "cervelo-soloist-2023"
  },
  {
   "id": "bmc-teammachine-sl-2021",
@@ -4108,7 +4141,7 @@
   "type": "Allround",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#c23a2c",
+  "kleur": "#2a45a8",
   "lak": "glans",
   "gewicht": 7.1,
   "groep": "Shimano Dura-Ace Di2",
@@ -4120,7 +4153,7 @@
    "frameset": 0.0385,
    "perGraad": -0.0002
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 506,
@@ -4230,7 +4263,8 @@
      201
     ]
    }
-  }
+  },
+  "vorm": "bmc-teammachine-sl-2021"
  },
  {
   "id": "specialized-tarmac-sl7-2021",
@@ -4240,19 +4274,19 @@
   "type": "Allround",
   "soort": "Allround",
   "model": "agree",
-  "kleur": "#6d7fa0",
-  "lak": "prisma",
+  "kleur": "#e2e2df",
+  "lak": "glans",
   "gewicht": 6.9,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "newmen-advanced-a50",
   "band": "conti-gp5000-s-tr-30",
-  "wangkleur": "#17181a",
+  "wangkleur": "#b58f5c",
   "stuurbreedte": 400,
   "cda": {
    "frameset": 0.037,
    "perGraad": -0.00026
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen allround-aeroframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "44": {
     "stack": 491,
@@ -4380,7 +4414,8 @@
      198
     ]
    }
-  }
+  },
+  "vorm": "specialized-tarmac-sl7-2021"
  },
  {
   "id": "merida-scultura-2022",
@@ -4390,8 +4425,8 @@
   "type": "Lichte racefiets",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#2c8a8f",
-  "lak": "glans",
+  "kleur": "#1c1d20",
+  "lak": "satijn",
   "gewicht": 7.0,
   "groep": "Shimano Ultegra Di2",
   "wielen": "newmen-evolution-sl-r35",
@@ -4402,7 +4437,7 @@
    "frameset": 0.0405,
    "perGraad": -0.00016
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 517,
@@ -4512,7 +4547,8 @@
      197
     ]
    }
-  }
+  },
+  "vorm": "merida-scultura-2022"
  },
  {
   "id": "orbea-orca-2024",
@@ -4522,8 +4558,8 @@
   "type": "Lichte racefiets",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#7d4a9c",
-  "lak": "prisma",
+  "kleur": "#c9702f",
+  "lak": "glans",
   "gewicht": 6.9,
   "groep": "Shimano Ultegra Di2",
   "wielen": "newmen-evolution-sl-r35",
@@ -4534,7 +4570,7 @@
    "frameset": 0.041,
    "perGraad": -0.00014
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2024); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2024); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 506,
@@ -4662,7 +4698,8 @@
      202
     ]
    }
-  }
+  },
+  "vorm": "orbea-orca-2024"
  },
  {
   "id": "scott-addict-rc-2022",
@@ -4672,7 +4709,7 @@
   "type": "Lichte racefiets",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#38423d",
+  "kleur": "#3d4042",
   "lak": "satijn",
   "gewicht": 6.9,
   "groep": "Shimano Ultegra Di2",
@@ -4684,7 +4721,7 @@
    "frameset": 0.0402,
    "perGraad": -0.00016
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 504,
@@ -4812,7 +4849,8 @@
      204
     ]
    }
-  }
+  },
+  "vorm": "scott-addict-rc-2022"
  },
  {
   "id": "specialized-aethos-2021",
@@ -4822,7 +4860,7 @@
   "type": "Lichte racefiets",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#a9763b",
+  "kleur": "#77756f",
   "lak": "glans",
   "gewicht": 6.2,
   "groep": "Shimano Dura-Ace Di2",
@@ -4834,7 +4872,7 @@
    "frameset": 0.0435,
    "perGraad": -4e-05
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2020); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2020); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "49": {
     "stack": 514,
@@ -4944,7 +4982,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "specialized-aethos-2021"
  },
  {
   "id": "rose-xlite-2022",
@@ -4954,7 +4993,7 @@
   "type": "Lichte racefiets",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#d2d6d8",
+  "kleur": "#1a1c1e",
   "lak": "satijn",
   "gewicht": 6.8,
   "groep": "Shimano Ultegra Di2",
@@ -4966,7 +5005,7 @@
    "frameset": 0.0405,
    "perGraad": -0.00016
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "50": {
     "stack": 520,
@@ -5076,7 +5115,8 @@
      202
     ]
    }
-  }
+  },
+  "vorm": "rose-xlite-2022"
  },
  {
   "id": "bianchi-specialissima-2021",
@@ -5086,7 +5126,7 @@
   "type": "Lichte racefiets",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#8fd6c4",
+  "kleur": "#6fcdb6",
   "lak": "glans",
   "gewicht": 6.8,
   "groep": "Shimano Dura-Ace Di2",
@@ -5098,7 +5138,7 @@
    "frameset": 0.0425,
    "perGraad": -8e-05
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "470": {
     "stack": 500,
@@ -5226,7 +5266,8 @@
      196
     ]
    }
-  }
+  },
+  "vorm": "bianchi-specialissima-2021"
  },
  {
   "id": "cervelo-r5-2022",
@@ -5236,8 +5277,8 @@
   "type": "Lichte racefiets",
   "soort": "Licht",
   "model": "klim",
-  "kleur": "#1f3c36",
-  "lak": "satijn",
+  "kleur": "#dfe0de",
+  "lak": "glans",
   "gewicht": 6.8,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "newmen-advanced-a50",
@@ -5248,7 +5289,7 @@
    "frameset": 0.0408,
    "perGraad": -0.00014
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen licht raceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "48": {
     "stack": 497,
@@ -5358,7 +5399,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "cervelo-r5-2022"
  },
  {
   "id": "trek-domane-slr-2023",
@@ -5368,7 +5410,7 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#365c45",
+  "kleur": "#ad202c",
   "lak": "glans",
   "gewicht": 7.9,
   "groep": "Shimano Ultegra Di2",
@@ -5380,7 +5422,7 @@
    "frameset": 0.0425,
    "perGraad": -0.00012
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "44": {
     "stack": 510,
@@ -5544,7 +5586,8 @@
      205
     ]
    }
-  }
+  },
+  "vorm": "trek-domane-slr-2023"
  },
  {
   "id": "specialized-roubaix-2019",
@@ -5554,7 +5597,7 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#d6632d",
+  "kleur": "#ac2529",
   "lak": "satijn",
   "gewicht": 8.2,
   "groep": "Shimano Ultegra Di2",
@@ -5566,7 +5609,7 @@
    "frameset": 0.043,
    "perGraad": -0.0001
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2019); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2019); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "44": {
     "stack": 540,
@@ -5712,7 +5755,8 @@
      209
     ]
    }
-  }
+  },
+  "vorm": "specialized-roubaix-2019"
  },
  {
   "id": "giant-defy-advanced-pro-2023",
@@ -5722,8 +5766,8 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#4b6ea8",
-  "lak": "glans",
+  "kleur": "#1d2836",
+  "lak": "prisma",
   "gewicht": 7.8,
   "groep": "Shimano Ultegra Di2",
   "wielen": "newmen-evolution-sl-r35",
@@ -5734,7 +5778,7 @@
    "frameset": 0.0422,
    "perGraad": -0.00012
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "S": {
     "stack": 546,
@@ -5826,7 +5870,8 @@
      199
     ]
    }
-  }
+  },
+  "vorm": "giant-defy-advanced-pro-2023"
  },
  {
   "id": "cannondale-synapse-carbon-2022",
@@ -5836,8 +5881,8 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#8d2f35",
-  "lak": "satijn",
+  "kleur": "#c4ad22",
+  "lak": "glans",
   "gewicht": 8.3,
   "groep": "Shimano 105 Di2",
   "wielen": "newmen-evolution-sl-r35",
@@ -5848,7 +5893,7 @@
    "frameset": 0.0425,
    "perGraad": -0.00012
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "48": {
     "stack": 530,
@@ -5958,7 +6003,8 @@
      204
     ]
    }
-  }
+  },
+  "vorm": "cannondale-synapse-carbon-2022"
  },
  {
   "id": "van-rysel-ncr-cf-2023",
@@ -5968,8 +6014,8 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#5a6b7a",
-  "lak": "satijn",
+  "kleur": "#1e52ae",
+  "lak": "glans",
   "gewicht": 8.6,
   "groep": "SRAM Rival AXS",
   "wielen": "newmen-evolution-sl-r35",
@@ -5980,7 +6026,7 @@
    "frameset": 0.0432,
    "perGraad": -0.0001
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 509,
@@ -6090,7 +6136,8 @@
      193
     ]
    }
-  }
+  },
+  "vorm": "van-rysel-ncr-cf-2023"
  },
  {
   "id": "focus-paralane-2021",
@@ -6100,7 +6147,7 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#25282b",
+  "kleur": "#9b9d9e",
   "lak": "satijn",
   "gewicht": 8.4,
   "groep": "Shimano Ultegra Di2",
@@ -6112,7 +6159,7 @@
    "frameset": 0.0435,
    "perGraad": -8e-05
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 534,
@@ -6222,7 +6269,8 @@
      203
     ]
    }
-  }
+  },
+  "vorm": "focus-paralane-2021"
  },
  {
   "id": "ridley-fenix-2023",
@@ -6232,7 +6280,7 @@
   "type": "Endurance",
   "soort": "Endurance",
   "model": "attain",
-  "kleur": "#c3c7c4",
+  "kleur": "#98172a",
   "lak": "glans",
   "gewicht": 8.4,
   "groep": "Shimano 105 Di2",
@@ -6244,7 +6292,7 @@
    "frameset": 0.0432,
    "perGraad": -0.0001
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen enduranceframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 517,
@@ -6336,7 +6384,8 @@
      200
     ]
    }
-  }
+  },
+  "vorm": "ridley-fenix-2023"
  },
  {
   "id": "canyon-grizl-2021",
@@ -6346,19 +6395,19 @@
   "type": "Gravel",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#6f7f5c",
+  "kleur": "#8b92ae",
   "lak": "satijn",
   "gewicht": 9.0,
   "groep": "Shimano GRX",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#1a1b1d",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.0505,
    "perGraad": 0.0003
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 522,
@@ -6488,7 +6537,8 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "canyon-grizl-2021"
  },
  {
   "id": "specialized-crux-2022",
@@ -6498,19 +6548,19 @@
   "type": "Gravel",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#b98f5a",
+  "kleur": "#561d27",
   "lak": "glans",
   "gewicht": 7.6,
   "groep": "SRAM Force AXS",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#17181a",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.048,
    "perGraad": 0.0002
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "49": {
     "stack": 530,
@@ -6622,7 +6672,8 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "specialized-crux-2022"
  },
  {
   "id": "specialized-diverge-2021",
@@ -6632,19 +6683,19 @@
   "type": "Gravel",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#4e6b72",
+  "kleur": "#9bb9c1",
   "lak": "satijn",
   "gewicht": 8.8,
   "groep": "Shimano GRX",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#1a1b1d",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.0505,
    "perGraad": 0.0003
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "44": {
     "stack": 568,
@@ -6792,7 +6843,8 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "specialized-diverge-2021"
  },
  {
   "id": "trek-checkpoint-2022",
@@ -6802,19 +6854,19 @@
   "type": "Gravel",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#8c3b34",
+  "kleur": "#8c1d30",
   "lak": "satijn",
   "gewicht": 9.3,
   "groep": "Shimano GRX",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#1a1b1d",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.0508,
    "perGraad": 0.0003
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "49": {
     "stack": 538,
@@ -6926,7 +6978,8 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "trek-checkpoint-2022"
  },
  {
   "id": "cervelo-aspero-2021",
@@ -6936,19 +6989,19 @@
   "type": "Gravel",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#d9c9a5",
+  "kleur": "#8bb0b9",
   "lak": "glans",
   "gewicht": 8.4,
   "groep": "Shimano GRX",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#17181a",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.047,
    "perGraad": 0.0001
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "48": {
     "stack": 505,
@@ -7063,7 +7116,8 @@
   "bandbreedte": 40,
   "trefwoorden": [
    "aspero"
-  ]
+  ],
+  "vorm": "cervelo-aspero-2021"
  },
  {
   "id": "giant-revolt-2022",
@@ -7073,19 +7127,19 @@
   "type": "Gravel",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#2f4f7a",
+  "kleur": "#3b858b",
   "lak": "satijn",
   "gewicht": 8.9,
   "groep": "Shimano GRX",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#1a1b1d",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.0505,
    "perGraad": 0.0003
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 556,
@@ -7197,7 +7251,8 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "giant-revolt-2022"
  },
  {
   "id": "bmc-kaius-2023",
@@ -7207,19 +7262,19 @@
   "type": "Gravelrace",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#dadbd6",
+  "kleur": "#dba31d",
   "lak": "glans",
   "gewicht": 7.9,
   "groep": "SRAM Force AXS",
   "wielen": "newmen-advanced-g34",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#17181a",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.0445,
    "perGraad": -0.0001
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "47": {
     "stack": 510,
@@ -7331,7 +7386,9 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "bmc-kaius-2023",
+  "kleurVork": "#36aaa6"
  },
  {
   "id": "ridley-kanzo-adventure-2022",
@@ -7341,19 +7398,19 @@
   "type": "Gravel",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#5b5148",
+  "kleur": "#bd622b",
   "lak": "satijn",
   "gewicht": 9.8,
   "groep": "Shimano GRX",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#17181a",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.0515,
    "perGraad": 0.0003
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2022); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 546,
@@ -7447,7 +7504,8 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "ridley-kanzo-adventure-2022"
  },
  {
   "id": "3t-exploro-race-2021",
@@ -7457,19 +7515,19 @@
   "type": "Gravelrace",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#1f2225",
-  "lak": "prisma",
+  "kleur": "#cf722b",
+  "lak": "glans",
   "gewicht": 8.4,
   "groep": "Shimano GRX",
   "wielen": "gravel-25",
   "band": "gravel-45",
-  "wangkleur": "#a9714f",
+  "wangkleur": "#17181a",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.044,
    "perGraad": -0.0001
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2021); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XXS": {
     "stack": 520,
@@ -7581,7 +7639,8 @@
    }
   },
   "wielstraal": 0.351,
-  "bandbreedte": 40
+  "bandbreedte": 40,
+  "vorm": "3t-exploro-race-2021"
  },
  {
   "id": "giant-trinity-2023",
@@ -7591,8 +7650,8 @@
   "type": "Tijdrit en triatlon",
   "soort": "Tijdrit",
   "model": "tijdrit",
-  "kleur": "#3f6fd0",
-  "lak": "glans",
+  "kleur": "#2a5fb0",
+  "lak": "prisma",
   "gewicht": 9.2,
   "groep": "Shimano Dura-Ace Di2",
   "wielen": "tijdrit-80-dicht",
@@ -7603,7 +7662,7 @@
    "frameset": 0.0275,
    "perGraad": -0.0007
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen tijdritframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "S": {
     "stack": 510,
@@ -7659,7 +7718,8 @@
      193
     ]
    }
-  }
+  },
+  "vorm": "giant-trinity-2023"
  },
  {
   "id": "ridley-dean-fast-2023",
@@ -7669,7 +7729,7 @@
   "type": "Tijdrit en triatlon",
   "soort": "Tijdrit",
   "model": "tijdrit",
-  "kleur": "#c7362e",
+  "kleur": "#c01c1f",
   "lak": "glans",
   "gewicht": 9.1,
   "groep": "Shimano Dura-Ace Di2",
@@ -7681,7 +7741,7 @@
    "frameset": 0.0272,
    "perGraad": -0.0007
   },
-  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is een algemeen tijdritframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: geometrics.mtb-news.de (modeljaar 2023); de aanbevolen lengte per maat is daaruit geschat. Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: schatting op basis van de framevorm, geen openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "S": {
     "stack": 495,
@@ -7737,7 +7797,8 @@
      182
     ]
    }
-  }
+  },
+  "vorm": "ridley-dean-fast-2023"
  },
  {
   "id": "cube-nuroad-c62-pro-fe-2027",
@@ -7747,19 +7808,19 @@
   "type": "Gravel, volledig uitgerust",
   "soort": "Gravel",
   "model": "gravel",
-  "kleur": "#4f5a47",
+  "kleur": "#6b6259",
   "lak": "satijn",
   "gewicht": 10.2,
   "groep": "Shimano GRX RX820, 2x12 (48/31, 11-36)",
   "wielen": "newmen-advanced-g34",
   "band": "g-one-overland-45",
-  "wangkleur": "#17181a",
+  "wangkleur": "#1a1b1d",
   "stuurbreedte": 440,
   "cda": {
    "frameset": 0.0585,
    "perGraad": 0.0008
   },
-  "bron": "Geometrie: tabel van de fabrikant (maat XS tot XL). Uitvoering volgens CUBE en Rabe Bike: kleur cedar n stone, 10,2 kg, Newmen Advanced G.34, banden 45-622, vaste spatborden, ACID-drager, verlichting en standaard. Luchtweerstand: schatting; spatborden, drager, lampen en standaard zijn samen op 0,0085 m² gezet, zonder openbare meetwaarde. De 3D-vorm is een algemeen gravelframe dat naar deze maten is gevormd, niet het exacte model.",
+  "bron": "Geometrie: tabel van de fabrikant (maat XS tot XL). Uitvoering volgens CUBE en Rabe Bike: kleur cedar n stone, 10,2 kg, Newmen Advanced G.34, banden 45-622, vaste spatborden, ACID-drager, verlichting en standaard. Luchtweerstand: schatting; spatborden, drager, lampen en standaard zijn samen op 0,0085 m² gezet, zonder openbare meetwaarde. De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's.",
   "maten": {
    "XS": {
     "stack": 520,
@@ -7865,6 +7926,7 @@
    "spatborden",
    "bagagedrager",
    "woon-werk"
-  ]
+  ],
+  "vorm": "cube-nuroad-c62-pro-fe-2027"
  }
 ]

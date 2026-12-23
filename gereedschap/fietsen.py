@@ -8,7 +8,7 @@ def maten(namen,stack,reach,ht,hta,sta,st,slope,cs,drop,len_,off=45,stem=None,cr
         o[k]=dict(stack=round(stack[i]),reach=round(reach[i]),balhoofd=round(ht[i]),hoekBalhoofd=L(hta)[i],hoekZitbuis=L(sta)[i],zitbuis=st[i],helling=L(slope)[i],liggend=c,bbDrop=d,wielbasis=round(w),stuurpen=L(stem)[i],crank=L(crank)[i],lengte=len_[i])
     return o
 GEO='Geometrie: Bike Insights, uit de tabel van de fabrikant.'
-VORM=' De 3D-vorm is een algemeen {} dat naar deze maten is gevormd, niet het exacte model.'
+VORM=" De 3D-vorm is voor deze fiets apart gemaakt: maten uit de tabel, buisvorm en kleur naar productfoto's; een benadering, zonder logo's."
 def fiets(id,merk,naam,jaar,type,groepnaam,model,kleur,lak,gew,groep,wielen,band,frameset,perg,luchtbron,m,**k):
     v={'aerorace':'aeroframe','agree':'allround-aeroframe','klim':'licht raceframe','attain':'enduranceframe','gravel':'gravelframe','tijdrit':'tijdritframe','staal':'stalen frame'}[model]
     F.append(dict(id=id,merk=merk,naam=naam,jaar=jaar,type=type,soort=groepnaam,model=model,kleur=kleur,lak=lak,gewicht=gew,groep=groep,wielen=wielen,band=band,wangkleur=k.pop('wang','#17181a'),stuurbreedte=k.pop('stuur',400),cda=dict(frameset=frameset,perGraad=perg),bron=f"{k.pop('geo',GEO)} Gewicht: richtwaarde voor een complete fiets. Luchtweerstand: {luchtbron}{VORM.format(v) if model not in('staal',) else ''}",maten=m,**k))
@@ -36,6 +36,10 @@ for w in [dict(id='dt-arc-1100-50',naam='DT Swiss ARC 1100 DICUT 50',soort='Carb
  dict(id='reserve-57-64',naam='Reserve 57/64 Turbulent Aero',soort='Carbon',voor=57,achter=64,breedte=31,spaken=24,gewicht=1580,kleur='#141518',ruwheid=.45,bron='Hoogtes: Reserve. Breedte en gewicht: richtwaarde. Luchtweerstand geschat uit de velghoogte.'),
  dict(id='gravel-25',naam='Gravelwiel 25 mm',soort='Aluminium',voor=25,achter=25,breedte=30,spaken=28,gewicht=1750,kleur='#202327',ruwheid=.6,bron='Algemene lage gravelvelg. Luchtweerstand geschat uit de velghoogte.')]: W.append(w)
 exec(open('/home/claude/build/meer.py').read())
+import sys; sys.path.insert(0,'/home/claude/build/frames'); from vormen import V as VORMEN
+for f in F:
+    v=VORMEN[f['id']][2]; f.update(kleur=v['kleur'],lak=v['lak'],vorm=f['id'],wangkleur=v.get('wang','#17181a'))
+    if 'vork' in v: f['kleurVork']=v['vork']
 json.dump(F,open(P+'fietsen.json','w'),ensure_ascii=False,indent=1); json.dump(W,open(P+'wielen.json','w'),ensure_ascii=False,indent=1)
 M=json.load(open(P+'modellen.json')); M={k:M[k] for k in ('attain','agree')}
 NM=dict(aerorace='Aero (diep profiel)',klim='Licht raceframe',gravel='Gravel',staal='Klassiek staal',tijdrit='Tijdrit')
@@ -45,5 +49,6 @@ for k in NM:
     if k=='klim': b['stuurpen']=110
     M[k]=dict(naam=NM[k],bestand=f'assets/{k}.glb.txt',geometrie=b,stuurpen=b['stuurpen'],frontaal=FR[k],grepen=g,zadelklem=sc)
 M['staal']['kleuren']=dict(cockpit='#c9cdd0',tape='#7a4a2a',zadelpen='#c9cdd0',zadel='#5e3a22'); M['tijdrit']['ligstuur']=True
+for k,v in dict(attain='cube-attain-c62-slx-2025',agree='cube-agree-c62-pro-2027',aerorace='canyon-aeroad-cfr-2025',klim='canyon-ultimate-cf-slx-2025',gravel='cube-nuroad-c62-2026',staal='klassiek-staal',tijdrit='canyon-speedmax-cf-slx-2026').items(): M[k]['vorm']=v
 json.dump(M,open(P+'modellen.json','w'),ensure_ascii=False,indent=1)
 for f in F: print(f['id'],f['model'],f['cda'],{k:(m['wielbasis'],m['stuurpen']) for k,m in f['maten'].items()})

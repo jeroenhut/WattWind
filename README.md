@@ -37,6 +37,14 @@ Statische webapp (HTML, CSS, JavaScript-modules, Three.js r180). Geen bouwstap n
 
 `assets/helm.json` en `assets/helm.bin.txt`: drie helmen, de achterhoofdband en de riemen in het hoofdassenstelsel van een referentiehoofd. `pasHelm` schaalt ze naar schedellengte, -breedte en kruinhoogte; de riemen volgen het gezicht punt voor punt. `assets/haardicht.bin.txt` geeft de haardichtheid per punt.
 
+## Fietsen: eigen vorm
+
+`assets/frame/<id>.txt` bevat per fiets het frame, de voorvork en de zadelpen, plus de maten waarin ze zijn getekend, de kleurvlakken en de plek van de bidonbouten. Het veld `vorm` in `data/fietsen.json` wijst dat bestand aan; zonder `vorm` gebruikt de app de `vorm` uit `data/modellen.json` die bij `model` hoort. `kleurVork` is optioneel.
+
+De bestanden komen uit `gereedschap/frames/`: `vormen.py` heeft per fiets de buisdieptes, de hoogte van de achterbrug en de kleuren, `frame.py` bouwt de vorm als afstandsveld uit de geometrietabel. Nieuwe fiets: regel in `vormen.py`, dan `python3 frame.py <id>`. `js/lak.js` verzorgt lak, bandprofiel en korrel.
+
+Bronnen van de vormen: geometrie zoals vermeld bij `bron`; buisvorm en kleur afgelezen van productfoto's van fabrikanten, winkels en testbladen via Bing Afbeeldingen. De foto's zelf en logo's zitten niet in dit project. Merk- en modelnamen zijn van hun eigenaren.
+
 ## Fietsen: extra velden
 
 `accessoires` is een lijst met `spatborden`, `drager`, `verlichting` en `standaard`. `trefwoorden` zijn extra zoekwoorden voor het zoekveld.
@@ -56,4 +64,4 @@ De app schrijft Nederlands. `js/taal.js` vertaalt alles wat in de pagina verschi
 
 ## Repo
 
-`gereedschap/` bevat de scripts waarmee de data, helmen, lichamen en kaartfoto's zijn gemaakt en de tests (`klik.py`, `taal.py`). Ze verwachten de mappen zoals tijdens de bouw en zijn niet nodig om de app te draaien.
+`gereedschap/` bevat de scripts waarmee de data, frames, helmen, lichamen en kaartfoto's zijn gemaakt en de tests (`klik.py`, `taal.py`). Ze verwachten de mappen zoals tijdens de bouw en zijn niet nodig om de app te draaien.

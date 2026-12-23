@@ -42,7 +42,8 @@
    -211.59,
    0,
    714.32
-  ]
+  ],
+  "vorm": "cube-attain-c62-slx-2025"
  },
  "agree": {
   "naam": "Aero (Agree-vorm)",
@@ -87,7 +88,8 @@
    -220.69,
    0,
    716.84
-  ]
+  ],
+  "vorm": "cube-agree-c62-pro-2027"
  },
  "aerorace": {
   "naam": "Aero (diep profiel)",
@@ -148,7 +150,8 @@
    -226.93,
    0,
    714.89
-  ]
+  ],
+  "vorm": "canyon-aeroad-cfr-2025"
  },
  "klim": {
   "naam": "Licht raceframe",
@@ -209,7 +212,8 @@
    -220.68,
    0,
    716.84
-  ]
+  ],
+  "vorm": "canyon-ultimate-cf-slx-2025"
  },
  "gravel": {
   "naam": "Gravel",
@@ -270,7 +274,8 @@
    -226.43,
    0,
    715.14
-  ]
+  ],
+  "vorm": "cube-nuroad-c62-2026"
  },
  "staal": {
   "naam": "Klassiek staal",
@@ -337,7 +342,8 @@
    "tape": "#7a4a2a",
    "zadelpen": "#c9cdd0",
    "zadel": "#5e3a22"
-  }
+  },
+  "vorm": "klassiek-staal"
  },
  "tijdrit": {
   "naam": "Tijdrit",
@@ -414,6 +420,7 @@
    0,
    732.78
   ],
-  "ligstuur": true
+  "ligstuur": true,
+  "vorm": "canyon-speedmax-cf-slx-2026"
  }
 }
